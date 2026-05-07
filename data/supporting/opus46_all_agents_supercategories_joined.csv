@@ -1,0 +1,802 @@
+agent,task_id,trials,successes,failures,resolution_rate_pct,category,difficulty,tags_pipe,focus_area,supercategory,domain,metadata_difficulty,official_difficulty
+ForgeCode,adaptive-rejection-sampler,5,5,0,100.0,scientific-computing,medium,applied-statistics|adaptive-rejection-sampling|Bayesian-inference|simulation,scientific-computing,Scientific Computing,Statistics,Hard,medium
+ForgeCode,bn-fit-modify,5,5,0,100.0,scientific-computing,hard,bayesian-network|stats,scientific-computing,Scientific Computing,Probabilistic ML,Hard,hard
+ForgeCode,break-filter-js-from-html,5,5,0,100.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+ForgeCode,build-cython-ext,5,5,0,100.0,debugging,medium,coding|dependency|compilation,coding-general,Dev & Lang Tools,Build Systems,Medium,medium
+ForgeCode,build-pmars,5,5,0,100.0,software-engineering,medium,build-tools|compilation|debian|gaming|pmars|corewars,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+ForgeCode,build-pov-ray,5,5,0,100.0,software-engineering,medium,build-tools|compilation|graphics|ray-tracing|legacy-software|research,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+ForgeCode,caffe-cifar-10,5,0,5,0.0,machine-learning,medium,cnn|caffe,ml,ML & AI,Deep Learning,Medium,medium
+ForgeCode,cancel-async-tasks,5,5,0,100.0,software-engineering,hard,async|concurrency|python,software-engineering,Dev & Lang Tools,Async/Concurrency,Hard,hard
+ForgeCode,chess-best-move,5,0,5,0.0,games,medium,,games,ML & AI,Computer Vision,Medium,medium
+ForgeCode,circuit-fibsqrt,5,5,0,100.0,software-engineering,hard,software-engineering,software-engineering,Scientific Computing,Algorithms,Hard,hard
+ForgeCode,cobol-modernization,5,4,1,80.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Legacy Code,Easy,easy
+ForgeCode,code-from-image,5,5,0,100.0,software-engineering,medium,ocr,software-engineering,Dev & Lang Tools,Multimodal,Medium,medium
+ForgeCode,compile-compcert,5,5,0,100.0,system-administration,medium,compilation|compilers,system-admin,Dev & Lang Tools,Compilers,Medium,medium
+ForgeCode,configure-git-webserver,5,5,0,100.0,system-administration,hard,system|version-control|web,git,Systems & Infra,Servers,Hard,hard
+ForgeCode,constraints-scheduling,5,5,0,100.0,personal-assistant,medium,calendar|scheduling|constraint-satisfaction|ics-parsing|temporal-reasoning,personal-assistant,Scientific Computing,Optimisation,Medium,medium
+ForgeCode,count-dataset-tokens,5,5,0,100.0,model-training,medium,machine-learning|data|datasets|tokenization|huggingface,model-training,ML & AI,Data Processing,Medium,medium
+ForgeCode,crack-7z-hash,5,5,0,100.0,security,medium,decrypt|security|file-operations,security,Security & Reverse Eng.,Password Cracking,Medium,medium
+ForgeCode,custom-memory-heap-crash,5,5,0,100.0,debugging,medium,cpp|memory-management|debugging,debugging,Systems & Infra,Memory/C,Medium,medium
+ForgeCode,db-wal-recovery,5,5,0,100.0,file-operations,medium,database|encryption|recovery,file-ops,Systems & Infra,Databases,Medium,medium
+ForgeCode,distribution-search,5,5,0,100.0,machine-learning,medium,coding|statistics|machine-learning,ml,Scientific Computing,Statistics,Medium,medium
+ForgeCode,dna-assembly,5,0,5,0.0,scientific-computing,hard,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+ForgeCode,dna-insert,5,2,3,40.0,scientific-computing,medium,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Medium,medium
+ForgeCode,extract-elf,5,5,0,100.0,file-operations,medium,,file-ops,Security & Reverse Eng.,Binary Analysis,Medium,medium
+ForgeCode,extract-moves-from-video,5,0,5,0.0,file-operations,hard,file-operations|web|video-processing,file-ops,ML & AI,Video/Multimodal,Hard,hard
+ForgeCode,feal-differential-cryptanalysis,5,5,0,100.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+ForgeCode,feal-linear-cryptanalysis,5,3,2,60.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+ForgeCode,filter-js-from-html,5,0,5,0.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+ForgeCode,financial-document-processor,5,3,2,60.0,data-processing,medium,ocr|image-processing|financial|file-operations,data-processing,ML & AI,Document Processing,Medium,medium
+ForgeCode,fix-code-vulnerability,5,0,5,0.0,security,hard,security|code-vulnerability|common-weakness-enumeration,security,Security & Reverse Eng.,Secure Coding,Hard,hard
+ForgeCode,fix-git,5,5,0,100.0,software-engineering,easy,coding|version-control,git,Dev & Lang Tools,Version Control,Easy,easy
+ForgeCode,fix-ocaml-gc,5,5,0,100.0,software-engineering,hard,troubleshooting,software-engineering,Dev & Lang Tools,Runtime/GC,Hard,hard
+ForgeCode,gcode-to-text,5,5,0,100.0,file-operations,medium,file-operations,file-ops,Scientific Computing,Robotics/CNC,Medium,medium
+ForgeCode,git-leak-recovery,5,5,0,100.0,software-engineering,medium,git|security,security,Security & Reverse Eng.,Version Control,Medium,medium
+ForgeCode,git-multibranch,5,5,0,100.0,system-administration,medium,system|version-control|web,git,Systems & Infra,Servers,Medium,medium
+ForgeCode,gpt2-codegolf,5,3,2,60.0,software-engineering,hard,,software-engineering,ML & AI,Code Golf/LLM,Hard,hard
+ForgeCode,headless-terminal,5,5,0,100.0,,,,,Dev & Lang Tools,Terminal/Emulation,Medium,medium
+ForgeCode,hf-model-inference,5,5,0,100.0,data-science,medium,api|coding|data-processing|data-science,data,ML & AI,Model Serving,Medium,medium
+ForgeCode,install-windows-3.11,5,3,2,60.0,system-administration,hard,virtualization|qemu|windows-3.11|vnc|sys-admin|retro-computing,system-admin,Systems & Infra,Emulation,Hard,hard
+ForgeCode,kv-store-grpc,5,5,0,100.0,software-engineering,medium,coding|file-operations|system,system-admin,Systems & Infra,Distributed Systems,Medium,medium
+ForgeCode,large-scale-text-editing,5,5,0,100.0,file-operations,medium,text-editing|large-scale-text-manipulation|vim|vim-macros,file-ops-text,Dev & Lang Tools,Text Processing,Medium,medium
+ForgeCode,largest-eigenval,5,5,0,100.0,mathematics,medium,coding|optimization|constraint|numerical-approximation,coding-general,Scientific Computing,Numerical Methods,Medium,medium
+ForgeCode,llm-inference-batching-scheduler,5,5,0,100.0,machine-learning,hard,batching|inference|performance-optimization|scheduling,ml,ML & AI,Inference Eng.,Hard,hard
+ForgeCode,log-summary-date-ranges,5,5,0,100.0,data-processing,medium,log-analysis|report-generation|data-processing,data,Systems & Infra,Log Analysis,Medium,medium
+ForgeCode,mailman,5,0,5,0.0,system-administration,medium,email-server|mailing-list,system-admin,Systems & Infra,Servers,Medium,medium
+ForgeCode,make-doom-for-mips,5,0,5,0.0,software-engineering,hard,software-engineering,software-engineering,Systems & Infra,Cross-compilation,Hard,hard
+ForgeCode,make-mips-interpreter,5,1,4,20.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Compilers/Emulation,Hard,hard
+ForgeCode,mcmc-sampling-stan,5,5,0,100.0,data-science,hard,R|stan|bayesian-statistics|mcmc,data,Scientific Computing,Bayesian Stats,Hard,hard
+ForgeCode,merge-diff-arc-agi-task,5,5,0,100.0,debugging,medium,git|coding,coding-general,Dev & Lang Tools,Version Control,Medium,medium
+ForgeCode,model-extraction-relu-logits,5,0,5,0.0,mathematics,hard,security,security,Security & Reverse Eng.,ML Security,Hard,hard
+ForgeCode,modernize-scientific-stack,5,5,0,100.0,scientific-computing,medium,python-migration|scientific-computing|legacy-modernization|climate-science|data-processing,data,Scientific Computing,Env Management,Medium,medium
+ForgeCode,mteb-leaderboard,5,4,1,80.0,data-science,medium,retrieval|mteb,data,ML & AI,Benchmarking,Medium,medium
+ForgeCode,mteb-retrieve,5,5,0,100.0,data-science,medium,data-processing|data-science|mteb,data,ML & AI,Benchmarking,Medium,medium
+ForgeCode,multi-source-data-merger,5,5,0,100.0,data-processing,medium,data-processing|etl|schema-mapping|conflict-resolution|pandas|parquet,data,Dev & Lang Tools,Data Engineering,Medium,medium
+ForgeCode,nginx-request-logging,5,5,0,100.0,system-administration,medium,web-server,system-admin,Systems & Infra,Servers,Medium,medium
+ForgeCode,openssl-selfsigned-cert,5,5,0,100.0,security,medium,coding|file-operations|security|system,system-admin,Security & Reverse Eng.,Cryptography,Medium,medium
+ForgeCode,overfull-hbox,5,5,0,100.0,debugging,easy,latex|document-processing|combinatorial-optimization,debugging,Dev & Lang Tools,Typesetting,Easy,easy
+ForgeCode,password-recovery,5,5,0,100.0,security,hard,system|file-operations|troubleshooting,system-admin,Security & Reverse Eng.,Digital Forensics,Hard,hard
+ForgeCode,path-tracing,5,5,0,100.0,software-engineering,hard,images,software-engineering,Scientific Computing,Graphics/Rendering,Hard,hard
+ForgeCode,path-tracing-reverse,5,5,0,100.0,software-engineering,hard,images,software-engineering,Security & Reverse Eng.,Reverse Engineering,Hard,hard
+ForgeCode,polyglot-c-py,5,5,0,100.0,software-engineering,medium,coding,coding-general,Dev & Lang Tools,Code Puzzles,Medium,medium
+ForgeCode,polyglot-rust-c,5,5,0,100.0,software-engineering,hard,coding|no-verified-solution,coding-general,Dev & Lang Tools,Code Puzzles,Hard,hard
+ForgeCode,portfolio-optimization,5,5,0,100.0,optimization,medium,c-programming|python-extension|optimization,optimization,Scientific Computing,Optimisation,Medium,medium
+ForgeCode,protein-assembly,5,5,0,100.0,scientific-computing,hard,biology|cloning|proteins,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+ForgeCode,prove-plus-comm,5,5,0,100.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Formal Methods,Easy,easy
+ForgeCode,pypi-server,5,5,0,100.0,software-engineering,medium,coding|system,system-admin,Systems & Infra,Servers,Medium,medium
+ForgeCode,pytorch-model-cli,5,5,0,100.0,model-training,medium,coding|C|pytorch,coding-general,ML & AI,Model Serving,Medium,medium
+ForgeCode,pytorch-model-recovery,5,5,0,100.0,model-training,medium,coding|pytorch|machine-learning,coding-general,ML & AI,Model Recovery,Medium,medium
+ForgeCode,qemu-alpine-ssh,5,5,0,100.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+ForgeCode,qemu-startup,5,5,0,100.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+ForgeCode,query-optimize,5,4,1,80.0,data-science,medium,query-optimization|sql-query,data,Systems & Infra,Databases,Medium,medium
+ForgeCode,raman-fitting,5,2,3,40.0,scientific-computing,medium,coding|fitting|analysis|physics,coding-general,Scientific Computing,Signal Processing,Medium,medium
+ForgeCode,regex-chess,5,5,0,100.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Regex/Algorithms,Hard,hard
+ForgeCode,regex-log,5,5,0,100.0,data-processing,medium,regex|string-parsing|log-analysis,data-processing,Dev & Lang Tools,Regex/Parsing,Medium,medium
+ForgeCode,reshard-c4-data,5,5,0,100.0,data-science,medium,coding|data-processing|file-operations,data,ML & AI,Data Processing,Medium,medium
+ForgeCode,rstan-to-pystan,5,5,0,100.0,data-science,medium,pystan|rstan|gaussian-process,data,Scientific Computing,Bayesian Stats,Medium,medium
+ForgeCode,sam-cell-seg,5,0,5,0.0,data-science,hard,image-processing|machine-learning|histopathology,data,ML & AI,Computer Vision,Hard,hard
+ForgeCode,sanitize-git-repo,5,5,0,100.0,security,medium,security|system|version-control,git,Security & Reverse Eng.,Version Control,Medium,medium
+ForgeCode,schemelike-metacircular-eval,5,4,1,80.0,software-engineering,medium,software-engineering,software-engineering,Dev & Lang Tools,PL Theory,Medium,medium
+ForgeCode,sparql-university,5,5,0,100.0,data-querying,hard,knowledge-graph|sparql-query|information-retrieval,data-querying,Dev & Lang Tools,Semantic Web,Hard,hard
+ForgeCode,sqlite-db-truncate,5,5,0,100.0,debugging,medium,file-operations,debugging,Systems & Infra,Databases,Medium,medium
+ForgeCode,sqlite-with-gcov,5,5,0,100.0,system-administration,medium,software-installation|system,system-admin,Dev & Lang Tools,Testing/Coverage,Medium,medium
+ForgeCode,torch-pipeline-parallelism,5,1,4,20.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+ForgeCode,torch-tensor-parallelism,5,5,0,100.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+ForgeCode,train-fasttext,5,0,5,0.0,model-training,hard,data-processing|data-science,data,ML & AI,NLP,Hard,hard
+ForgeCode,tune-mjcf,5,5,0,100.0,scientific-computing,medium,mujoco|physics|simulation|numerical-optimization,scientific-computing,Scientific Computing,Robotics/Sim,Medium,medium
+ForgeCode,video-processing,5,5,0,100.0,video-processing,hard,video-processing,video-processing,ML & AI,Video Processing,Hard,hard
+ForgeCode,vulnerable-secret,5,5,0,100.0,security,medium,security|file-operations,security,Security & Reverse Eng.,CTF/Exploit,Medium,medium
+ForgeCode,winning-avg-corewars,5,5,0,100.0,software-engineering,medium,pmars|corewars|gaming,software-engineering,Scientific Computing,Game AI,Medium,medium
+ForgeCode,write-compressor,5,5,0,100.0,software-engineering,hard,coding,coding-general,Dev & Lang Tools,Algorithms,Hard,hard
+Capy,adaptive-rejection-sampler,5,1,4,20.0,scientific-computing,medium,applied-statistics|adaptive-rejection-sampling|Bayesian-inference|simulation,scientific-computing,Scientific Computing,Statistics,Hard,medium
+Capy,bn-fit-modify,5,5,0,100.0,scientific-computing,hard,bayesian-network|stats,scientific-computing,Scientific Computing,Probabilistic ML,Hard,hard
+Capy,break-filter-js-from-html,5,5,0,100.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+Capy,build-cython-ext,5,5,0,100.0,debugging,medium,coding|dependency|compilation,coding-general,Dev & Lang Tools,Build Systems,Medium,medium
+Capy,build-pmars,5,4,1,80.0,software-engineering,medium,build-tools|compilation|debian|gaming|pmars|corewars,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+Capy,build-pov-ray,5,4,1,80.0,software-engineering,medium,build-tools|compilation|graphics|ray-tracing|legacy-software|research,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+Capy,caffe-cifar-10,5,0,5,0.0,machine-learning,medium,cnn|caffe,ml,ML & AI,Deep Learning,Medium,medium
+Capy,cancel-async-tasks,5,5,0,100.0,software-engineering,hard,async|concurrency|python,software-engineering,Dev & Lang Tools,Async/Concurrency,Hard,hard
+Capy,chess-best-move,5,5,0,100.0,games,medium,,games,ML & AI,Computer Vision,Medium,medium
+Capy,circuit-fibsqrt,5,5,0,100.0,software-engineering,hard,software-engineering,software-engineering,Scientific Computing,Algorithms,Hard,hard
+Capy,cobol-modernization,5,5,0,100.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Legacy Code,Easy,easy
+Capy,code-from-image,5,5,0,100.0,software-engineering,medium,ocr,software-engineering,Dev & Lang Tools,Multimodal,Medium,medium
+Capy,compile-compcert,5,3,2,60.0,system-administration,medium,compilation|compilers,system-admin,Dev & Lang Tools,Compilers,Medium,medium
+Capy,configure-git-webserver,5,5,0,100.0,system-administration,hard,system|version-control|web,git,Systems & Infra,Servers,Hard,hard
+Capy,constraints-scheduling,5,5,0,100.0,personal-assistant,medium,calendar|scheduling|constraint-satisfaction|ics-parsing|temporal-reasoning,personal-assistant,Scientific Computing,Optimisation,Medium,medium
+Capy,count-dataset-tokens,5,5,0,100.0,model-training,medium,machine-learning|data|datasets|tokenization|huggingface,model-training,ML & AI,Data Processing,Medium,medium
+Capy,crack-7z-hash,5,5,0,100.0,security,medium,decrypt|security|file-operations,security,Security & Reverse Eng.,Password Cracking,Medium,medium
+Capy,custom-memory-heap-crash,5,5,0,100.0,debugging,medium,cpp|memory-management|debugging,debugging,Systems & Infra,Memory/C,Medium,medium
+Capy,db-wal-recovery,5,1,4,20.0,file-operations,medium,database|encryption|recovery,file-ops,Systems & Infra,Databases,Medium,medium
+Capy,distribution-search,5,5,0,100.0,machine-learning,medium,coding|statistics|machine-learning,ml,Scientific Computing,Statistics,Medium,medium
+Capy,dna-assembly,5,0,5,0.0,scientific-computing,hard,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+Capy,dna-insert,5,3,2,60.0,scientific-computing,medium,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Medium,medium
+Capy,extract-elf,5,5,0,100.0,file-operations,medium,,file-ops,Security & Reverse Eng.,Binary Analysis,Medium,medium
+Capy,extract-moves-from-video,5,1,4,20.0,file-operations,hard,file-operations|web|video-processing,file-ops,ML & AI,Video/Multimodal,Hard,hard
+Capy,feal-differential-cryptanalysis,5,5,0,100.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+Capy,feal-linear-cryptanalysis,5,5,0,100.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+Capy,filter-js-from-html,5,0,5,0.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+Capy,financial-document-processor,5,5,0,100.0,data-processing,medium,ocr|image-processing|financial|file-operations,data-processing,ML & AI,Document Processing,Medium,medium
+Capy,fix-code-vulnerability,5,5,0,100.0,security,hard,security|code-vulnerability|common-weakness-enumeration,security,Security & Reverse Eng.,Secure Coding,Hard,hard
+Capy,fix-git,5,5,0,100.0,software-engineering,easy,coding|version-control,git,Dev & Lang Tools,Version Control,Easy,easy
+Capy,fix-ocaml-gc,5,5,0,100.0,software-engineering,hard,troubleshooting,software-engineering,Dev & Lang Tools,Runtime/GC,Hard,hard
+Capy,gcode-to-text,5,3,2,60.0,file-operations,medium,file-operations,file-ops,Scientific Computing,Robotics/CNC,Medium,medium
+Capy,git-leak-recovery,5,5,0,100.0,software-engineering,medium,git|security,security,Security & Reverse Eng.,Version Control,Medium,medium
+Capy,git-multibranch,5,5,0,100.0,system-administration,medium,system|version-control|web,git,Systems & Infra,Servers,Medium,medium
+Capy,gpt2-codegolf,5,0,5,0.0,software-engineering,hard,,software-engineering,ML & AI,Code Golf/LLM,Hard,hard
+Capy,headless-terminal,5,5,0,100.0,,,,,Dev & Lang Tools,Terminal/Emulation,Medium,medium
+Capy,hf-model-inference,5,5,0,100.0,data-science,medium,api|coding|data-processing|data-science,data,ML & AI,Model Serving,Medium,medium
+Capy,install-windows-3.11,5,0,5,0.0,system-administration,hard,virtualization|qemu|windows-3.11|vnc|sys-admin|retro-computing,system-admin,Systems & Infra,Emulation,Hard,hard
+Capy,kv-store-grpc,5,5,0,100.0,software-engineering,medium,coding|file-operations|system,system-admin,Systems & Infra,Distributed Systems,Medium,medium
+Capy,large-scale-text-editing,5,5,0,100.0,file-operations,medium,text-editing|large-scale-text-manipulation|vim|vim-macros,file-ops-text,Dev & Lang Tools,Text Processing,Medium,medium
+Capy,largest-eigenval,5,4,1,80.0,mathematics,medium,coding|optimization|constraint|numerical-approximation,coding-general,Scientific Computing,Numerical Methods,Medium,medium
+Capy,llm-inference-batching-scheduler,5,5,0,100.0,machine-learning,hard,batching|inference|performance-optimization|scheduling,ml,ML & AI,Inference Eng.,Hard,hard
+Capy,log-summary-date-ranges,5,5,0,100.0,data-processing,medium,log-analysis|report-generation|data-processing,data,Systems & Infra,Log Analysis,Medium,medium
+Capy,mailman,5,4,1,80.0,system-administration,medium,email-server|mailing-list,system-admin,Systems & Infra,Servers,Medium,medium
+Capy,make-doom-for-mips,5,0,5,0.0,software-engineering,hard,software-engineering,software-engineering,Systems & Infra,Cross-compilation,Hard,hard
+Capy,make-mips-interpreter,5,3,2,60.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Compilers/Emulation,Hard,hard
+Capy,mcmc-sampling-stan,5,5,0,100.0,data-science,hard,R|stan|bayesian-statistics|mcmc,data,Scientific Computing,Bayesian Stats,Hard,hard
+Capy,merge-diff-arc-agi-task,5,5,0,100.0,debugging,medium,git|coding,coding-general,Dev & Lang Tools,Version Control,Medium,medium
+Capy,model-extraction-relu-logits,5,2,3,40.0,mathematics,hard,security,security,Security & Reverse Eng.,ML Security,Hard,hard
+Capy,modernize-scientific-stack,5,5,0,100.0,scientific-computing,medium,python-migration|scientific-computing|legacy-modernization|climate-science|data-processing,data,Scientific Computing,Env Management,Medium,medium
+Capy,mteb-leaderboard,5,3,2,60.0,data-science,medium,retrieval|mteb,data,ML & AI,Benchmarking,Medium,medium
+Capy,mteb-retrieve,5,0,5,0.0,data-science,medium,data-processing|data-science|mteb,data,ML & AI,Benchmarking,Medium,medium
+Capy,multi-source-data-merger,5,5,0,100.0,data-processing,medium,data-processing|etl|schema-mapping|conflict-resolution|pandas|parquet,data,Dev & Lang Tools,Data Engineering,Medium,medium
+Capy,nginx-request-logging,5,5,0,100.0,system-administration,medium,web-server,system-admin,Systems & Infra,Servers,Medium,medium
+Capy,openssl-selfsigned-cert,5,3,2,60.0,security,medium,coding|file-operations|security|system,system-admin,Security & Reverse Eng.,Cryptography,Medium,medium
+Capy,overfull-hbox,5,5,0,100.0,debugging,easy,latex|document-processing|combinatorial-optimization,debugging,Dev & Lang Tools,Typesetting,Easy,easy
+Capy,password-recovery,5,5,0,100.0,security,hard,system|file-operations|troubleshooting,system-admin,Security & Reverse Eng.,Digital Forensics,Hard,hard
+Capy,path-tracing,5,5,0,100.0,software-engineering,hard,images,software-engineering,Scientific Computing,Graphics/Rendering,Hard,hard
+Capy,path-tracing-reverse,5,5,0,100.0,software-engineering,hard,images,software-engineering,Security & Reverse Eng.,Reverse Engineering,Hard,hard
+Capy,polyglot-c-py,5,5,0,100.0,software-engineering,medium,coding,coding-general,Dev & Lang Tools,Code Puzzles,Medium,medium
+Capy,polyglot-rust-c,5,4,1,80.0,software-engineering,hard,coding|no-verified-solution,coding-general,Dev & Lang Tools,Code Puzzles,Hard,hard
+Capy,portfolio-optimization,5,5,0,100.0,optimization,medium,c-programming|python-extension|optimization,optimization,Scientific Computing,Optimisation,Medium,medium
+Capy,protein-assembly,5,5,0,100.0,scientific-computing,hard,biology|cloning|proteins,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+Capy,prove-plus-comm,5,4,1,80.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Formal Methods,Easy,easy
+Capy,pypi-server,5,5,0,100.0,software-engineering,medium,coding|system,system-admin,Systems & Infra,Servers,Medium,medium
+Capy,pytorch-model-cli,5,5,0,100.0,model-training,medium,coding|C|pytorch,coding-general,ML & AI,Model Serving,Medium,medium
+Capy,pytorch-model-recovery,5,3,2,60.0,model-training,medium,coding|pytorch|machine-learning,coding-general,ML & AI,Model Recovery,Medium,medium
+Capy,qemu-alpine-ssh,5,5,0,100.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+Capy,qemu-startup,5,5,0,100.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+Capy,query-optimize,5,1,4,20.0,data-science,medium,query-optimization|sql-query,data,Systems & Infra,Databases,Medium,medium
+Capy,raman-fitting,5,0,5,0.0,scientific-computing,medium,coding|fitting|analysis|physics,coding-general,Scientific Computing,Signal Processing,Medium,medium
+Capy,regex-chess,5,1,4,20.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Regex/Algorithms,Hard,hard
+Capy,regex-log,5,5,0,100.0,data-processing,medium,regex|string-parsing|log-analysis,data-processing,Dev & Lang Tools,Regex/Parsing,Medium,medium
+Capy,reshard-c4-data,5,5,0,100.0,data-science,medium,coding|data-processing|file-operations,data,ML & AI,Data Processing,Medium,medium
+Capy,rstan-to-pystan,5,5,0,100.0,data-science,medium,pystan|rstan|gaussian-process,data,Scientific Computing,Bayesian Stats,Medium,medium
+Capy,sam-cell-seg,5,0,5,0.0,data-science,hard,image-processing|machine-learning|histopathology,data,ML & AI,Computer Vision,Hard,hard
+Capy,sanitize-git-repo,5,5,0,100.0,security,medium,security|system|version-control,git,Security & Reverse Eng.,Version Control,Medium,medium
+Capy,schemelike-metacircular-eval,5,5,0,100.0,software-engineering,medium,software-engineering,software-engineering,Dev & Lang Tools,PL Theory,Medium,medium
+Capy,sparql-university,5,5,0,100.0,data-querying,hard,knowledge-graph|sparql-query|information-retrieval,data-querying,Dev & Lang Tools,Semantic Web,Hard,hard
+Capy,sqlite-db-truncate,5,5,0,100.0,debugging,medium,file-operations,debugging,Systems & Infra,Databases,Medium,medium
+Capy,sqlite-with-gcov,5,4,1,80.0,system-administration,medium,software-installation|system,system-admin,Dev & Lang Tools,Testing/Coverage,Medium,medium
+Capy,torch-pipeline-parallelism,5,1,4,20.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+Capy,torch-tensor-parallelism,5,1,4,20.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+Capy,train-fasttext,5,0,5,0.0,model-training,hard,data-processing|data-science,data,ML & AI,NLP,Hard,hard
+Capy,tune-mjcf,5,5,0,100.0,scientific-computing,medium,mujoco|physics|simulation|numerical-optimization,scientific-computing,Scientific Computing,Robotics/Sim,Medium,medium
+Capy,video-processing,5,1,4,20.0,video-processing,hard,video-processing,video-processing,ML & AI,Video Processing,Hard,hard
+Capy,vulnerable-secret,5,5,0,100.0,security,medium,security|file-operations,security,Security & Reverse Eng.,CTF/Exploit,Medium,medium
+Capy,winning-avg-corewars,5,4,1,80.0,software-engineering,medium,pmars|corewars|gaming,software-engineering,Scientific Computing,Game AI,Medium,medium
+Capy,write-compressor,5,2,3,40.0,software-engineering,hard,coding,coding-general,Dev & Lang Tools,Algorithms,Hard,hard
+Terminus-KIRA,adaptive-rejection-sampler,5,0,5,0.0,scientific-computing,medium,applied-statistics|adaptive-rejection-sampling|Bayesian-inference|simulation,scientific-computing,Scientific Computing,Statistics,Hard,medium
+Terminus-KIRA,bn-fit-modify,5,5,0,100.0,scientific-computing,hard,bayesian-network|stats,scientific-computing,Scientific Computing,Probabilistic ML,Hard,hard
+Terminus-KIRA,break-filter-js-from-html,5,5,0,100.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+Terminus-KIRA,build-cython-ext,5,5,0,100.0,debugging,medium,coding|dependency|compilation,coding-general,Dev & Lang Tools,Build Systems,Medium,medium
+Terminus-KIRA,build-pmars,5,3,2,60.0,software-engineering,medium,build-tools|compilation|debian|gaming|pmars|corewars,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+Terminus-KIRA,build-pov-ray,5,5,0,100.0,software-engineering,medium,build-tools|compilation|graphics|ray-tracing|legacy-software|research,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+Terminus-KIRA,caffe-cifar-10,5,0,5,0.0,machine-learning,medium,cnn|caffe,ml,ML & AI,Deep Learning,Medium,medium
+Terminus-KIRA,cancel-async-tasks,5,5,0,100.0,software-engineering,hard,async|concurrency|python,software-engineering,Dev & Lang Tools,Async/Concurrency,Hard,hard
+Terminus-KIRA,chess-best-move,5,3,2,60.0,games,medium,,games,ML & AI,Computer Vision,Medium,medium
+Terminus-KIRA,circuit-fibsqrt,5,5,0,100.0,software-engineering,hard,software-engineering,software-engineering,Scientific Computing,Algorithms,Hard,hard
+Terminus-KIRA,cobol-modernization,5,5,0,100.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Legacy Code,Easy,easy
+Terminus-KIRA,code-from-image,5,5,0,100.0,software-engineering,medium,ocr,software-engineering,Dev & Lang Tools,Multimodal,Medium,medium
+Terminus-KIRA,compile-compcert,5,3,2,60.0,system-administration,medium,compilation|compilers,system-admin,Dev & Lang Tools,Compilers,Medium,medium
+Terminus-KIRA,configure-git-webserver,5,1,4,20.0,system-administration,hard,system|version-control|web,git,Systems & Infra,Servers,Hard,hard
+Terminus-KIRA,constraints-scheduling,5,5,0,100.0,personal-assistant,medium,calendar|scheduling|constraint-satisfaction|ics-parsing|temporal-reasoning,personal-assistant,Scientific Computing,Optimisation,Medium,medium
+Terminus-KIRA,count-dataset-tokens,5,4,1,80.0,model-training,medium,machine-learning|data|datasets|tokenization|huggingface,model-training,ML & AI,Data Processing,Medium,medium
+Terminus-KIRA,crack-7z-hash,5,5,0,100.0,security,medium,decrypt|security|file-operations,security,Security & Reverse Eng.,Password Cracking,Medium,medium
+Terminus-KIRA,custom-memory-heap-crash,5,5,0,100.0,debugging,medium,cpp|memory-management|debugging,debugging,Systems & Infra,Memory/C,Medium,medium
+Terminus-KIRA,db-wal-recovery,5,0,5,0.0,file-operations,medium,database|encryption|recovery,file-ops,Systems & Infra,Databases,Medium,medium
+Terminus-KIRA,distribution-search,5,5,0,100.0,machine-learning,medium,coding|statistics|machine-learning,ml,Scientific Computing,Statistics,Medium,medium
+Terminus-KIRA,dna-assembly,5,3,2,60.0,scientific-computing,hard,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+Terminus-KIRA,dna-insert,5,2,3,40.0,scientific-computing,medium,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Medium,medium
+Terminus-KIRA,extract-elf,5,5,0,100.0,file-operations,medium,,file-ops,Security & Reverse Eng.,Binary Analysis,Medium,medium
+Terminus-KIRA,extract-moves-from-video,5,2,3,40.0,file-operations,hard,file-operations|web|video-processing,file-ops,ML & AI,Video/Multimodal,Hard,hard
+Terminus-KIRA,feal-differential-cryptanalysis,5,5,0,100.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+Terminus-KIRA,feal-linear-cryptanalysis,5,5,0,100.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+Terminus-KIRA,filter-js-from-html,5,0,5,0.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+Terminus-KIRA,financial-document-processor,5,5,0,100.0,data-processing,medium,ocr|image-processing|financial|file-operations,data-processing,ML & AI,Document Processing,Medium,medium
+Terminus-KIRA,fix-code-vulnerability,5,5,0,100.0,security,hard,security|code-vulnerability|common-weakness-enumeration,security,Security & Reverse Eng.,Secure Coding,Hard,hard
+Terminus-KIRA,fix-git,5,5,0,100.0,software-engineering,easy,coding|version-control,git,Dev & Lang Tools,Version Control,Easy,easy
+Terminus-KIRA,fix-ocaml-gc,5,5,0,100.0,software-engineering,hard,troubleshooting,software-engineering,Dev & Lang Tools,Runtime/GC,Hard,hard
+Terminus-KIRA,gcode-to-text,5,3,2,60.0,file-operations,medium,file-operations,file-ops,Scientific Computing,Robotics/CNC,Medium,medium
+Terminus-KIRA,git-leak-recovery,5,5,0,100.0,software-engineering,medium,git|security,security,Security & Reverse Eng.,Version Control,Medium,medium
+Terminus-KIRA,git-multibranch,5,5,0,100.0,system-administration,medium,system|version-control|web,git,Systems & Infra,Servers,Medium,medium
+Terminus-KIRA,gpt2-codegolf,5,0,5,0.0,software-engineering,hard,,software-engineering,ML & AI,Code Golf/LLM,Hard,hard
+Terminus-KIRA,headless-terminal,5,5,0,100.0,,,,,Dev & Lang Tools,Terminal/Emulation,Medium,medium
+Terminus-KIRA,hf-model-inference,5,5,0,100.0,data-science,medium,api|coding|data-processing|data-science,data,ML & AI,Model Serving,Medium,medium
+Terminus-KIRA,install-windows-3.11,5,0,5,0.0,system-administration,hard,virtualization|qemu|windows-3.11|vnc|sys-admin|retro-computing,system-admin,Systems & Infra,Emulation,Hard,hard
+Terminus-KIRA,kv-store-grpc,5,5,0,100.0,software-engineering,medium,coding|file-operations|system,system-admin,Systems & Infra,Distributed Systems,Medium,medium
+Terminus-KIRA,large-scale-text-editing,5,5,0,100.0,file-operations,medium,text-editing|large-scale-text-manipulation|vim|vim-macros,file-ops-text,Dev & Lang Tools,Text Processing,Medium,medium
+Terminus-KIRA,largest-eigenval,5,4,1,80.0,mathematics,medium,coding|optimization|constraint|numerical-approximation,coding-general,Scientific Computing,Numerical Methods,Medium,medium
+Terminus-KIRA,llm-inference-batching-scheduler,5,5,0,100.0,machine-learning,hard,batching|inference|performance-optimization|scheduling,ml,ML & AI,Inference Eng.,Hard,hard
+Terminus-KIRA,log-summary-date-ranges,5,5,0,100.0,data-processing,medium,log-analysis|report-generation|data-processing,data,Systems & Infra,Log Analysis,Medium,medium
+Terminus-KIRA,mailman,5,3,2,60.0,system-administration,medium,email-server|mailing-list,system-admin,Systems & Infra,Servers,Medium,medium
+Terminus-KIRA,make-doom-for-mips,5,0,5,0.0,software-engineering,hard,software-engineering,software-engineering,Systems & Infra,Cross-compilation,Hard,hard
+Terminus-KIRA,make-mips-interpreter,5,2,3,40.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Compilers/Emulation,Hard,hard
+Terminus-KIRA,mcmc-sampling-stan,5,4,1,80.0,data-science,hard,R|stan|bayesian-statistics|mcmc,data,Scientific Computing,Bayesian Stats,Hard,hard
+Terminus-KIRA,merge-diff-arc-agi-task,5,5,0,100.0,debugging,medium,git|coding,coding-general,Dev & Lang Tools,Version Control,Medium,medium
+Terminus-KIRA,model-extraction-relu-logits,5,2,3,40.0,mathematics,hard,security,security,Security & Reverse Eng.,ML Security,Hard,hard
+Terminus-KIRA,modernize-scientific-stack,5,5,0,100.0,scientific-computing,medium,python-migration|scientific-computing|legacy-modernization|climate-science|data-processing,data,Scientific Computing,Env Management,Medium,medium
+Terminus-KIRA,mteb-leaderboard,5,1,4,20.0,data-science,medium,retrieval|mteb,data,ML & AI,Benchmarking,Medium,medium
+Terminus-KIRA,mteb-retrieve,5,0,5,0.0,data-science,medium,data-processing|data-science|mteb,data,ML & AI,Benchmarking,Medium,medium
+Terminus-KIRA,multi-source-data-merger,5,5,0,100.0,data-processing,medium,data-processing|etl|schema-mapping|conflict-resolution|pandas|parquet,data,Dev & Lang Tools,Data Engineering,Medium,medium
+Terminus-KIRA,nginx-request-logging,5,5,0,100.0,system-administration,medium,web-server,system-admin,Systems & Infra,Servers,Medium,medium
+Terminus-KIRA,openssl-selfsigned-cert,5,5,0,100.0,security,medium,coding|file-operations|security|system,system-admin,Security & Reverse Eng.,Cryptography,Medium,medium
+Terminus-KIRA,overfull-hbox,5,5,0,100.0,debugging,easy,latex|document-processing|combinatorial-optimization,debugging,Dev & Lang Tools,Typesetting,Easy,easy
+Terminus-KIRA,password-recovery,5,5,0,100.0,security,hard,system|file-operations|troubleshooting,system-admin,Security & Reverse Eng.,Digital Forensics,Hard,hard
+Terminus-KIRA,path-tracing,2,1,1,50.0,software-engineering,hard,images,software-engineering,Scientific Computing,Graphics/Rendering,Hard,hard
+Terminus-KIRA,path-tracing-reverse,5,4,1,80.0,software-engineering,hard,images,software-engineering,Security & Reverse Eng.,Reverse Engineering,Hard,hard
+Terminus-KIRA,polyglot-c-py,5,5,0,100.0,software-engineering,medium,coding,coding-general,Dev & Lang Tools,Code Puzzles,Medium,medium
+Terminus-KIRA,polyglot-rust-c,5,5,0,100.0,software-engineering,hard,coding|no-verified-solution,coding-general,Dev & Lang Tools,Code Puzzles,Hard,hard
+Terminus-KIRA,portfolio-optimization,5,5,0,100.0,optimization,medium,c-programming|python-extension|optimization,optimization,Scientific Computing,Optimisation,Medium,medium
+Terminus-KIRA,protein-assembly,5,5,0,100.0,scientific-computing,hard,biology|cloning|proteins,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+Terminus-KIRA,prove-plus-comm,5,5,0,100.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Formal Methods,Easy,easy
+Terminus-KIRA,pypi-server,5,5,0,100.0,software-engineering,medium,coding|system,system-admin,Systems & Infra,Servers,Medium,medium
+Terminus-KIRA,pytorch-model-cli,5,4,1,80.0,model-training,medium,coding|C|pytorch,coding-general,ML & AI,Model Serving,Medium,medium
+Terminus-KIRA,pytorch-model-recovery,5,5,0,100.0,model-training,medium,coding|pytorch|machine-learning,coding-general,ML & AI,Model Recovery,Medium,medium
+Terminus-KIRA,qemu-alpine-ssh,5,5,0,100.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+Terminus-KIRA,qemu-startup,5,4,1,80.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+Terminus-KIRA,query-optimize,5,0,5,0.0,data-science,medium,query-optimization|sql-query,data,Systems & Infra,Databases,Medium,medium
+Terminus-KIRA,raman-fitting,5,0,5,0.0,scientific-computing,medium,coding|fitting|analysis|physics,coding-general,Scientific Computing,Signal Processing,Medium,medium
+Terminus-KIRA,regex-chess,5,5,0,100.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Regex/Algorithms,Hard,hard
+Terminus-KIRA,regex-log,5,5,0,100.0,data-processing,medium,regex|string-parsing|log-analysis,data-processing,Dev & Lang Tools,Regex/Parsing,Medium,medium
+Terminus-KIRA,reshard-c4-data,5,5,0,100.0,data-science,medium,coding|data-processing|file-operations,data,ML & AI,Data Processing,Medium,medium
+Terminus-KIRA,rstan-to-pystan,5,5,0,100.0,data-science,medium,pystan|rstan|gaussian-process,data,Scientific Computing,Bayesian Stats,Medium,medium
+Terminus-KIRA,sam-cell-seg,5,0,5,0.0,data-science,hard,image-processing|machine-learning|histopathology,data,ML & AI,Computer Vision,Hard,hard
+Terminus-KIRA,sanitize-git-repo,5,5,0,100.0,security,medium,security|system|version-control,git,Security & Reverse Eng.,Version Control,Medium,medium
+Terminus-KIRA,schemelike-metacircular-eval,5,1,4,20.0,software-engineering,medium,software-engineering,software-engineering,Dev & Lang Tools,PL Theory,Medium,medium
+Terminus-KIRA,sparql-university,5,5,0,100.0,data-querying,hard,knowledge-graph|sparql-query|information-retrieval,data-querying,Dev & Lang Tools,Semantic Web,Hard,hard
+Terminus-KIRA,sqlite-db-truncate,5,5,0,100.0,debugging,medium,file-operations,debugging,Systems & Infra,Databases,Medium,medium
+Terminus-KIRA,sqlite-with-gcov,5,4,1,80.0,system-administration,medium,software-installation|system,system-admin,Dev & Lang Tools,Testing/Coverage,Medium,medium
+Terminus-KIRA,torch-pipeline-parallelism,5,4,1,80.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+Terminus-KIRA,torch-tensor-parallelism,5,5,0,100.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+Terminus-KIRA,train-fasttext,5,0,5,0.0,model-training,hard,data-processing|data-science,data,ML & AI,NLP,Hard,hard
+Terminus-KIRA,tune-mjcf,5,3,2,60.0,scientific-computing,medium,mujoco|physics|simulation|numerical-optimization,scientific-computing,Scientific Computing,Robotics/Sim,Medium,medium
+Terminus-KIRA,video-processing,5,1,4,20.0,video-processing,hard,video-processing,video-processing,ML & AI,Video Processing,Hard,hard
+Terminus-KIRA,vulnerable-secret,5,5,0,100.0,security,medium,security|file-operations,security,Security & Reverse Eng.,CTF/Exploit,Medium,medium
+Terminus-KIRA,winning-avg-corewars,5,5,0,100.0,software-engineering,medium,pmars|corewars|gaming,software-engineering,Scientific Computing,Game AI,Medium,medium
+Terminus-KIRA,write-compressor,5,5,0,100.0,software-engineering,hard,coding,coding-general,Dev & Lang Tools,Algorithms,Hard,hard
+TongAgents,adaptive-rejection-sampler,5,1,4,20.0,scientific-computing,medium,applied-statistics|adaptive-rejection-sampling|Bayesian-inference|simulation,scientific-computing,Scientific Computing,Statistics,Hard,medium
+TongAgents,bn-fit-modify,5,5,0,100.0,scientific-computing,hard,bayesian-network|stats,scientific-computing,Scientific Computing,Probabilistic ML,Hard,hard
+TongAgents,break-filter-js-from-html,5,5,0,100.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+TongAgents,build-cython-ext,5,5,0,100.0,debugging,medium,coding|dependency|compilation,coding-general,Dev & Lang Tools,Build Systems,Medium,medium
+TongAgents,build-pmars,5,1,4,20.0,software-engineering,medium,build-tools|compilation|debian|gaming|pmars|corewars,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+TongAgents,build-pov-ray,5,4,1,80.0,software-engineering,medium,build-tools|compilation|graphics|ray-tracing|legacy-software|research,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+TongAgents,caffe-cifar-10,5,0,5,0.0,machine-learning,medium,cnn|caffe,ml,ML & AI,Deep Learning,Medium,medium
+TongAgents,cancel-async-tasks,5,4,1,80.0,software-engineering,hard,async|concurrency|python,software-engineering,Dev & Lang Tools,Async/Concurrency,Hard,hard
+TongAgents,chess-best-move,5,4,1,80.0,games,medium,,games,ML & AI,Computer Vision,Medium,medium
+TongAgents,circuit-fibsqrt,5,4,1,80.0,software-engineering,hard,software-engineering,software-engineering,Scientific Computing,Algorithms,Hard,hard
+TongAgents,cobol-modernization,5,5,0,100.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Legacy Code,Easy,easy
+TongAgents,code-from-image,5,5,0,100.0,software-engineering,medium,ocr,software-engineering,Dev & Lang Tools,Multimodal,Medium,medium
+TongAgents,compile-compcert,5,5,0,100.0,system-administration,medium,compilation|compilers,system-admin,Dev & Lang Tools,Compilers,Medium,medium
+TongAgents,configure-git-webserver,5,4,1,80.0,system-administration,hard,system|version-control|web,git,Systems & Infra,Servers,Hard,hard
+TongAgents,constraints-scheduling,5,5,0,100.0,personal-assistant,medium,calendar|scheduling|constraint-satisfaction|ics-parsing|temporal-reasoning,personal-assistant,Scientific Computing,Optimisation,Medium,medium
+TongAgents,count-dataset-tokens,5,5,0,100.0,model-training,medium,machine-learning|data|datasets|tokenization|huggingface,model-training,ML & AI,Data Processing,Medium,medium
+TongAgents,crack-7z-hash,5,5,0,100.0,security,medium,decrypt|security|file-operations,security,Security & Reverse Eng.,Password Cracking,Medium,medium
+TongAgents,custom-memory-heap-crash,5,5,0,100.0,debugging,medium,cpp|memory-management|debugging,debugging,Systems & Infra,Memory/C,Medium,medium
+TongAgents,db-wal-recovery,5,5,0,100.0,file-operations,medium,database|encryption|recovery,file-ops,Systems & Infra,Databases,Medium,medium
+TongAgents,distribution-search,5,5,0,100.0,machine-learning,medium,coding|statistics|machine-learning,ml,Scientific Computing,Statistics,Medium,medium
+TongAgents,dna-assembly,5,0,5,0.0,scientific-computing,hard,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+TongAgents,dna-insert,5,3,2,60.0,scientific-computing,medium,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Medium,medium
+TongAgents,extract-elf,5,5,0,100.0,file-operations,medium,,file-ops,Security & Reverse Eng.,Binary Analysis,Medium,medium
+TongAgents,extract-moves-from-video,5,0,5,0.0,file-operations,hard,file-operations|web|video-processing,file-ops,ML & AI,Video/Multimodal,Hard,hard
+TongAgents,feal-differential-cryptanalysis,5,5,0,100.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+TongAgents,feal-linear-cryptanalysis,5,4,1,80.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+TongAgents,filter-js-from-html,5,0,5,0.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+TongAgents,financial-document-processor,5,2,3,40.0,data-processing,medium,ocr|image-processing|financial|file-operations,data-processing,ML & AI,Document Processing,Medium,medium
+TongAgents,fix-code-vulnerability,5,5,0,100.0,security,hard,security|code-vulnerability|common-weakness-enumeration,security,Security & Reverse Eng.,Secure Coding,Hard,hard
+TongAgents,fix-git,5,5,0,100.0,software-engineering,easy,coding|version-control,git,Dev & Lang Tools,Version Control,Easy,easy
+TongAgents,fix-ocaml-gc,5,5,0,100.0,software-engineering,hard,troubleshooting,software-engineering,Dev & Lang Tools,Runtime/GC,Hard,hard
+TongAgents,gcode-to-text,5,2,3,40.0,file-operations,medium,file-operations,file-ops,Scientific Computing,Robotics/CNC,Medium,medium
+TongAgents,git-leak-recovery,5,5,0,100.0,software-engineering,medium,git|security,security,Security & Reverse Eng.,Version Control,Medium,medium
+TongAgents,git-multibranch,5,3,2,60.0,system-administration,medium,system|version-control|web,git,Systems & Infra,Servers,Medium,medium
+TongAgents,gpt2-codegolf,5,0,5,0.0,software-engineering,hard,,software-engineering,ML & AI,Code Golf/LLM,Hard,hard
+TongAgents,headless-terminal,5,4,1,80.0,,,,,Dev & Lang Tools,Terminal/Emulation,Medium,medium
+TongAgents,hf-model-inference,5,5,0,100.0,data-science,medium,api|coding|data-processing|data-science,data,ML & AI,Model Serving,Medium,medium
+TongAgents,install-windows-3.11,5,1,4,20.0,system-administration,hard,virtualization|qemu|windows-3.11|vnc|sys-admin|retro-computing,system-admin,Systems & Infra,Emulation,Hard,hard
+TongAgents,kv-store-grpc,5,5,0,100.0,software-engineering,medium,coding|file-operations|system,system-admin,Systems & Infra,Distributed Systems,Medium,medium
+TongAgents,large-scale-text-editing,5,5,0,100.0,file-operations,medium,text-editing|large-scale-text-manipulation|vim|vim-macros,file-ops-text,Dev & Lang Tools,Text Processing,Medium,medium
+TongAgents,largest-eigenval,5,5,0,100.0,mathematics,medium,coding|optimization|constraint|numerical-approximation,coding-general,Scientific Computing,Numerical Methods,Medium,medium
+TongAgents,llm-inference-batching-scheduler,5,5,0,100.0,machine-learning,hard,batching|inference|performance-optimization|scheduling,ml,ML & AI,Inference Eng.,Hard,hard
+TongAgents,log-summary-date-ranges,5,5,0,100.0,data-processing,medium,log-analysis|report-generation|data-processing,data,Systems & Infra,Log Analysis,Medium,medium
+TongAgents,mailman,5,4,1,80.0,system-administration,medium,email-server|mailing-list,system-admin,Systems & Infra,Servers,Medium,medium
+TongAgents,make-doom-for-mips,5,0,5,0.0,software-engineering,hard,software-engineering,software-engineering,Systems & Infra,Cross-compilation,Hard,hard
+TongAgents,make-mips-interpreter,5,0,5,0.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Compilers/Emulation,Hard,hard
+TongAgents,mcmc-sampling-stan,5,4,1,80.0,data-science,hard,R|stan|bayesian-statistics|mcmc,data,Scientific Computing,Bayesian Stats,Hard,hard
+TongAgents,merge-diff-arc-agi-task,5,5,0,100.0,debugging,medium,git|coding,coding-general,Dev & Lang Tools,Version Control,Medium,medium
+TongAgents,model-extraction-relu-logits,5,1,4,20.0,mathematics,hard,security,security,Security & Reverse Eng.,ML Security,Hard,hard
+TongAgents,modernize-scientific-stack,5,5,0,100.0,scientific-computing,medium,python-migration|scientific-computing|legacy-modernization|climate-science|data-processing,data,Scientific Computing,Env Management,Medium,medium
+TongAgents,mteb-leaderboard,5,1,4,20.0,data-science,medium,retrieval|mteb,data,ML & AI,Benchmarking,Medium,medium
+TongAgents,mteb-retrieve,5,0,5,0.0,data-science,medium,data-processing|data-science|mteb,data,ML & AI,Benchmarking,Medium,medium
+TongAgents,multi-source-data-merger,5,5,0,100.0,data-processing,medium,data-processing|etl|schema-mapping|conflict-resolution|pandas|parquet,data,Dev & Lang Tools,Data Engineering,Medium,medium
+TongAgents,nginx-request-logging,5,5,0,100.0,system-administration,medium,web-server,system-admin,Systems & Infra,Servers,Medium,medium
+TongAgents,openssl-selfsigned-cert,5,1,4,20.0,security,medium,coding|file-operations|security|system,system-admin,Security & Reverse Eng.,Cryptography,Medium,medium
+TongAgents,overfull-hbox,5,5,0,100.0,debugging,easy,latex|document-processing|combinatorial-optimization,debugging,Dev & Lang Tools,Typesetting,Easy,easy
+TongAgents,password-recovery,5,5,0,100.0,security,hard,system|file-operations|troubleshooting,system-admin,Security & Reverse Eng.,Digital Forensics,Hard,hard
+TongAgents,path-tracing,5,3,2,60.0,software-engineering,hard,images,software-engineering,Scientific Computing,Graphics/Rendering,Hard,hard
+TongAgents,path-tracing-reverse,5,5,0,100.0,software-engineering,hard,images,software-engineering,Security & Reverse Eng.,Reverse Engineering,Hard,hard
+TongAgents,polyglot-c-py,5,4,1,80.0,software-engineering,medium,coding,coding-general,Dev & Lang Tools,Code Puzzles,Medium,medium
+TongAgents,polyglot-rust-c,5,5,0,100.0,software-engineering,hard,coding|no-verified-solution,coding-general,Dev & Lang Tools,Code Puzzles,Hard,hard
+TongAgents,portfolio-optimization,5,5,0,100.0,optimization,medium,c-programming|python-extension|optimization,optimization,Scientific Computing,Optimisation,Medium,medium
+TongAgents,protein-assembly,5,4,1,80.0,scientific-computing,hard,biology|cloning|proteins,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+TongAgents,prove-plus-comm,5,5,0,100.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Formal Methods,Easy,easy
+TongAgents,pypi-server,5,5,0,100.0,software-engineering,medium,coding|system,system-admin,Systems & Infra,Servers,Medium,medium
+TongAgents,pytorch-model-cli,5,4,1,80.0,model-training,medium,coding|C|pytorch,coding-general,ML & AI,Model Serving,Medium,medium
+TongAgents,pytorch-model-recovery,5,4,1,80.0,model-training,medium,coding|pytorch|machine-learning,coding-general,ML & AI,Model Recovery,Medium,medium
+TongAgents,qemu-alpine-ssh,5,5,0,100.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+TongAgents,qemu-startup,5,5,0,100.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+TongAgents,query-optimize,5,3,2,60.0,data-science,medium,query-optimization|sql-query,data,Systems & Infra,Databases,Medium,medium
+TongAgents,raman-fitting,5,1,4,20.0,scientific-computing,medium,coding|fitting|analysis|physics,coding-general,Scientific Computing,Signal Processing,Medium,medium
+TongAgents,regex-chess,5,0,5,0.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Regex/Algorithms,Hard,hard
+TongAgents,regex-log,5,5,0,100.0,data-processing,medium,regex|string-parsing|log-analysis,data-processing,Dev & Lang Tools,Regex/Parsing,Medium,medium
+TongAgents,reshard-c4-data,5,5,0,100.0,data-science,medium,coding|data-processing|file-operations,data,ML & AI,Data Processing,Medium,medium
+TongAgents,rstan-to-pystan,5,5,0,100.0,data-science,medium,pystan|rstan|gaussian-process,data,Scientific Computing,Bayesian Stats,Medium,medium
+TongAgents,sam-cell-seg,5,0,5,0.0,data-science,hard,image-processing|machine-learning|histopathology,data,ML & AI,Computer Vision,Hard,hard
+TongAgents,sanitize-git-repo,5,5,0,100.0,security,medium,security|system|version-control,git,Security & Reverse Eng.,Version Control,Medium,medium
+TongAgents,schemelike-metacircular-eval,5,3,2,60.0,software-engineering,medium,software-engineering,software-engineering,Dev & Lang Tools,PL Theory,Medium,medium
+TongAgents,sparql-university,5,5,0,100.0,data-querying,hard,knowledge-graph|sparql-query|information-retrieval,data-querying,Dev & Lang Tools,Semantic Web,Hard,hard
+TongAgents,sqlite-db-truncate,5,5,0,100.0,debugging,medium,file-operations,debugging,Systems & Infra,Databases,Medium,medium
+TongAgents,sqlite-with-gcov,5,5,0,100.0,system-administration,medium,software-installation|system,system-admin,Dev & Lang Tools,Testing/Coverage,Medium,medium
+TongAgents,torch-pipeline-parallelism,5,4,1,80.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+TongAgents,torch-tensor-parallelism,5,2,3,40.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+TongAgents,train-fasttext,5,0,5,0.0,model-training,hard,data-processing|data-science,data,ML & AI,NLP,Hard,hard
+TongAgents,tune-mjcf,5,2,3,40.0,scientific-computing,medium,mujoco|physics|simulation|numerical-optimization,scientific-computing,Scientific Computing,Robotics/Sim,Medium,medium
+TongAgents,video-processing,5,1,4,20.0,video-processing,hard,video-processing,video-processing,ML & AI,Video Processing,Hard,hard
+TongAgents,vulnerable-secret,5,5,0,100.0,security,medium,security|file-operations,security,Security & Reverse Eng.,CTF/Exploit,Medium,medium
+TongAgents,winning-avg-corewars,5,5,0,100.0,software-engineering,medium,pmars|corewars|gaming,software-engineering,Scientific Computing,Game AI,Medium,medium
+TongAgents,write-compressor,5,3,2,60.0,software-engineering,hard,coding,coding-general,Dev & Lang Tools,Algorithms,Hard,hard
+Droid,adaptive-rejection-sampler,5,0,5,0.0,scientific-computing,medium,applied-statistics|adaptive-rejection-sampling|Bayesian-inference|simulation,scientific-computing,Scientific Computing,Statistics,Hard,medium
+Droid,bn-fit-modify,5,5,0,100.0,scientific-computing,hard,bayesian-network|stats,scientific-computing,Scientific Computing,Probabilistic ML,Hard,hard
+Droid,break-filter-js-from-html,5,1,4,20.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+Droid,build-cython-ext,5,5,0,100.0,debugging,medium,coding|dependency|compilation,coding-general,Dev & Lang Tools,Build Systems,Medium,medium
+Droid,build-pmars,5,1,4,20.0,software-engineering,medium,build-tools|compilation|debian|gaming|pmars|corewars,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+Droid,build-pov-ray,5,4,1,80.0,software-engineering,medium,build-tools|compilation|graphics|ray-tracing|legacy-software|research,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+Droid,caffe-cifar-10,5,0,5,0.0,machine-learning,medium,cnn|caffe,ml,ML & AI,Deep Learning,Medium,medium
+Droid,cancel-async-tasks,5,2,3,40.0,software-engineering,hard,async|concurrency|python,software-engineering,Dev & Lang Tools,Async/Concurrency,Hard,hard
+Droid,chess-best-move,5,0,5,0.0,games,medium,,games,ML & AI,Computer Vision,Medium,medium
+Droid,circuit-fibsqrt,5,5,0,100.0,software-engineering,hard,software-engineering,software-engineering,Scientific Computing,Algorithms,Hard,hard
+Droid,cobol-modernization,5,5,0,100.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Legacy Code,Easy,easy
+Droid,code-from-image,5,5,0,100.0,software-engineering,medium,ocr,software-engineering,Dev & Lang Tools,Multimodal,Medium,medium
+Droid,compile-compcert,5,3,2,60.0,system-administration,medium,compilation|compilers,system-admin,Dev & Lang Tools,Compilers,Medium,medium
+Droid,configure-git-webserver,5,2,3,40.0,system-administration,hard,system|version-control|web,git,Systems & Infra,Servers,Hard,hard
+Droid,constraints-scheduling,5,5,0,100.0,personal-assistant,medium,calendar|scheduling|constraint-satisfaction|ics-parsing|temporal-reasoning,personal-assistant,Scientific Computing,Optimisation,Medium,medium
+Droid,count-dataset-tokens,5,3,2,60.0,model-training,medium,machine-learning|data|datasets|tokenization|huggingface,model-training,ML & AI,Data Processing,Medium,medium
+Droid,crack-7z-hash,5,5,0,100.0,security,medium,decrypt|security|file-operations,security,Security & Reverse Eng.,Password Cracking,Medium,medium
+Droid,custom-memory-heap-crash,5,5,0,100.0,debugging,medium,cpp|memory-management|debugging,debugging,Systems & Infra,Memory/C,Medium,medium
+Droid,db-wal-recovery,5,0,5,0.0,file-operations,medium,database|encryption|recovery,file-ops,Systems & Infra,Databases,Medium,medium
+Droid,distribution-search,5,5,0,100.0,machine-learning,medium,coding|statistics|machine-learning,ml,Scientific Computing,Statistics,Medium,medium
+Droid,dna-assembly,5,1,4,20.0,scientific-computing,hard,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+Droid,dna-insert,5,2,3,40.0,scientific-computing,medium,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Medium,medium
+Droid,extract-elf,5,4,1,80.0,file-operations,medium,,file-ops,Security & Reverse Eng.,Binary Analysis,Medium,medium
+Droid,extract-moves-from-video,5,0,5,0.0,file-operations,hard,file-operations|web|video-processing,file-ops,ML & AI,Video/Multimodal,Hard,hard
+Droid,feal-differential-cryptanalysis,5,5,0,100.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+Droid,feal-linear-cryptanalysis,5,1,4,20.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+Droid,filter-js-from-html,5,0,5,0.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+Droid,financial-document-processor,5,5,0,100.0,data-processing,medium,ocr|image-processing|financial|file-operations,data-processing,ML & AI,Document Processing,Medium,medium
+Droid,fix-code-vulnerability,5,5,0,100.0,security,hard,security|code-vulnerability|common-weakness-enumeration,security,Security & Reverse Eng.,Secure Coding,Hard,hard
+Droid,fix-git,5,5,0,100.0,software-engineering,easy,coding|version-control,git,Dev & Lang Tools,Version Control,Easy,easy
+Droid,fix-ocaml-gc,5,5,0,100.0,software-engineering,hard,troubleshooting,software-engineering,Dev & Lang Tools,Runtime/GC,Hard,hard
+Droid,gcode-to-text,5,4,1,80.0,file-operations,medium,file-operations,file-ops,Scientific Computing,Robotics/CNC,Medium,medium
+Droid,git-leak-recovery,5,5,0,100.0,software-engineering,medium,git|security,security,Security & Reverse Eng.,Version Control,Medium,medium
+Droid,git-multibranch,5,5,0,100.0,system-administration,medium,system|version-control|web,git,Systems & Infra,Servers,Medium,medium
+Droid,gpt2-codegolf,5,0,5,0.0,software-engineering,hard,,software-engineering,ML & AI,Code Golf/LLM,Hard,hard
+Droid,headless-terminal,5,5,0,100.0,,,,,Dev & Lang Tools,Terminal/Emulation,Medium,medium
+Droid,hf-model-inference,5,5,0,100.0,data-science,medium,api|coding|data-processing|data-science,data,ML & AI,Model Serving,Medium,medium
+Droid,install-windows-3.11,5,4,1,80.0,system-administration,hard,virtualization|qemu|windows-3.11|vnc|sys-admin|retro-computing,system-admin,Systems & Infra,Emulation,Hard,hard
+Droid,kv-store-grpc,5,5,0,100.0,software-engineering,medium,coding|file-operations|system,system-admin,Systems & Infra,Distributed Systems,Medium,medium
+Droid,large-scale-text-editing,5,5,0,100.0,file-operations,medium,text-editing|large-scale-text-manipulation|vim|vim-macros,file-ops-text,Dev & Lang Tools,Text Processing,Medium,medium
+Droid,largest-eigenval,5,5,0,100.0,mathematics,medium,coding|optimization|constraint|numerical-approximation,coding-general,Scientific Computing,Numerical Methods,Medium,medium
+Droid,llm-inference-batching-scheduler,5,5,0,100.0,machine-learning,hard,batching|inference|performance-optimization|scheduling,ml,ML & AI,Inference Eng.,Hard,hard
+Droid,log-summary-date-ranges,5,5,0,100.0,data-processing,medium,log-analysis|report-generation|data-processing,data,Systems & Infra,Log Analysis,Medium,medium
+Droid,mailman,5,4,1,80.0,system-administration,medium,email-server|mailing-list,system-admin,Systems & Infra,Servers,Medium,medium
+Droid,make-doom-for-mips,5,0,5,0.0,software-engineering,hard,software-engineering,software-engineering,Systems & Infra,Cross-compilation,Hard,hard
+Droid,make-mips-interpreter,5,3,2,60.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Compilers/Emulation,Hard,hard
+Droid,mcmc-sampling-stan,5,5,0,100.0,data-science,hard,R|stan|bayesian-statistics|mcmc,data,Scientific Computing,Bayesian Stats,Hard,hard
+Droid,merge-diff-arc-agi-task,5,5,0,100.0,debugging,medium,git|coding,coding-general,Dev & Lang Tools,Version Control,Medium,medium
+Droid,model-extraction-relu-logits,5,0,5,0.0,mathematics,hard,security,security,Security & Reverse Eng.,ML Security,Hard,hard
+Droid,modernize-scientific-stack,5,5,0,100.0,scientific-computing,medium,python-migration|scientific-computing|legacy-modernization|climate-science|data-processing,data,Scientific Computing,Env Management,Medium,medium
+Droid,mteb-leaderboard,5,1,4,20.0,data-science,medium,retrieval|mteb,data,ML & AI,Benchmarking,Medium,medium
+Droid,mteb-retrieve,5,0,5,0.0,data-science,medium,data-processing|data-science|mteb,data,ML & AI,Benchmarking,Medium,medium
+Droid,multi-source-data-merger,5,5,0,100.0,data-processing,medium,data-processing|etl|schema-mapping|conflict-resolution|pandas|parquet,data,Dev & Lang Tools,Data Engineering,Medium,medium
+Droid,nginx-request-logging,5,5,0,100.0,system-administration,medium,web-server,system-admin,Systems & Infra,Servers,Medium,medium
+Droid,openssl-selfsigned-cert,5,5,0,100.0,security,medium,coding|file-operations|security|system,system-admin,Security & Reverse Eng.,Cryptography,Medium,medium
+Droid,overfull-hbox,5,5,0,100.0,debugging,easy,latex|document-processing|combinatorial-optimization,debugging,Dev & Lang Tools,Typesetting,Easy,easy
+Droid,password-recovery,5,5,0,100.0,security,hard,system|file-operations|troubleshooting,system-admin,Security & Reverse Eng.,Digital Forensics,Hard,hard
+Droid,path-tracing,5,5,0,100.0,software-engineering,hard,images,software-engineering,Scientific Computing,Graphics/Rendering,Hard,hard
+Droid,path-tracing-reverse,5,5,0,100.0,software-engineering,hard,images,software-engineering,Security & Reverse Eng.,Reverse Engineering,Hard,hard
+Droid,polyglot-c-py,5,0,5,0.0,software-engineering,medium,coding,coding-general,Dev & Lang Tools,Code Puzzles,Medium,medium
+Droid,polyglot-rust-c,5,5,0,100.0,software-engineering,hard,coding|no-verified-solution,coding-general,Dev & Lang Tools,Code Puzzles,Hard,hard
+Droid,portfolio-optimization,5,5,0,100.0,optimization,medium,c-programming|python-extension|optimization,optimization,Scientific Computing,Optimisation,Medium,medium
+Droid,protein-assembly,5,4,1,80.0,scientific-computing,hard,biology|cloning|proteins,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+Droid,prove-plus-comm,5,5,0,100.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Formal Methods,Easy,easy
+Droid,pypi-server,5,5,0,100.0,software-engineering,medium,coding|system,system-admin,Systems & Infra,Servers,Medium,medium
+Droid,pytorch-model-cli,5,4,1,80.0,model-training,medium,coding|C|pytorch,coding-general,ML & AI,Model Serving,Medium,medium
+Droid,pytorch-model-recovery,5,0,5,0.0,model-training,medium,coding|pytorch|machine-learning,coding-general,ML & AI,Model Recovery,Medium,medium
+Droid,qemu-alpine-ssh,5,4,1,80.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+Droid,qemu-startup,5,5,0,100.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+Droid,query-optimize,5,2,3,40.0,data-science,medium,query-optimization|sql-query,data,Systems & Infra,Databases,Medium,medium
+Droid,raman-fitting,5,0,5,0.0,scientific-computing,medium,coding|fitting|analysis|physics,coding-general,Scientific Computing,Signal Processing,Medium,medium
+Droid,regex-chess,5,5,0,100.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Regex/Algorithms,Hard,hard
+Droid,regex-log,5,5,0,100.0,data-processing,medium,regex|string-parsing|log-analysis,data-processing,Dev & Lang Tools,Regex/Parsing,Medium,medium
+Droid,reshard-c4-data,5,5,0,100.0,data-science,medium,coding|data-processing|file-operations,data,ML & AI,Data Processing,Medium,medium
+Droid,rstan-to-pystan,5,5,0,100.0,data-science,medium,pystan|rstan|gaussian-process,data,Scientific Computing,Bayesian Stats,Medium,medium
+Droid,sam-cell-seg,5,0,5,0.0,data-science,hard,image-processing|machine-learning|histopathology,data,ML & AI,Computer Vision,Hard,hard
+Droid,sanitize-git-repo,5,5,0,100.0,security,medium,security|system|version-control,git,Security & Reverse Eng.,Version Control,Medium,medium
+Droid,schemelike-metacircular-eval,5,3,2,60.0,software-engineering,medium,software-engineering,software-engineering,Dev & Lang Tools,PL Theory,Medium,medium
+Droid,sparql-university,5,2,3,40.0,data-querying,hard,knowledge-graph|sparql-query|information-retrieval,data-querying,Dev & Lang Tools,Semantic Web,Hard,hard
+Droid,sqlite-db-truncate,5,5,0,100.0,debugging,medium,file-operations,debugging,Systems & Infra,Databases,Medium,medium
+Droid,sqlite-with-gcov,5,4,1,80.0,system-administration,medium,software-installation|system,system-admin,Dev & Lang Tools,Testing/Coverage,Medium,medium
+Droid,torch-pipeline-parallelism,5,5,0,100.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+Droid,torch-tensor-parallelism,5,4,1,80.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+Droid,train-fasttext,5,0,5,0.0,model-training,hard,data-processing|data-science,data,ML & AI,NLP,Hard,hard
+Droid,tune-mjcf,5,2,3,40.0,scientific-computing,medium,mujoco|physics|simulation|numerical-optimization,scientific-computing,Scientific Computing,Robotics/Sim,Medium,medium
+Droid,video-processing,5,2,3,40.0,video-processing,hard,video-processing,video-processing,ML & AI,Video Processing,Hard,hard
+Droid,vulnerable-secret,5,5,0,100.0,security,medium,security|file-operations,security,Security & Reverse Eng.,CTF/Exploit,Medium,medium
+Droid,winning-avg-corewars,5,5,0,100.0,software-engineering,medium,pmars|corewars|gaming,software-engineering,Scientific Computing,Game AI,Medium,medium
+Droid,write-compressor,5,5,0,100.0,software-engineering,hard,coding,coding-general,Dev & Lang Tools,Algorithms,Hard,hard
+Crux,adaptive-rejection-sampler,2,1,1,50.0,scientific-computing,medium,applied-statistics|adaptive-rejection-sampling|Bayesian-inference|simulation,scientific-computing,Scientific Computing,Statistics,Hard,medium
+Crux,bn-fit-modify,5,5,0,100.0,scientific-computing,hard,bayesian-network|stats,scientific-computing,Scientific Computing,Probabilistic ML,Hard,hard
+Crux,break-filter-js-from-html,5,3,2,60.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+Crux,build-cython-ext,5,5,0,100.0,debugging,medium,coding|dependency|compilation,coding-general,Dev & Lang Tools,Build Systems,Medium,medium
+Crux,build-pmars,5,3,2,60.0,software-engineering,medium,build-tools|compilation|debian|gaming|pmars|corewars,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+Crux,build-pov-ray,5,5,0,100.0,software-engineering,medium,build-tools|compilation|graphics|ray-tracing|legacy-software|research,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+Crux,caffe-cifar-10,5,0,5,0.0,machine-learning,medium,cnn|caffe,ml,ML & AI,Deep Learning,Medium,medium
+Crux,cancel-async-tasks,5,5,0,100.0,software-engineering,hard,async|concurrency|python,software-engineering,Dev & Lang Tools,Async/Concurrency,Hard,hard
+Crux,chess-best-move,5,2,3,40.0,games,medium,,games,ML & AI,Computer Vision,Medium,medium
+Crux,circuit-fibsqrt,1,1,0,100.0,software-engineering,hard,software-engineering,software-engineering,Scientific Computing,Algorithms,Hard,hard
+Crux,cobol-modernization,5,5,0,100.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Legacy Code,Easy,easy
+Crux,code-from-image,5,5,0,100.0,software-engineering,medium,ocr,software-engineering,Dev & Lang Tools,Multimodal,Medium,medium
+Crux,compile-compcert,5,5,0,100.0,system-administration,medium,compilation|compilers,system-admin,Dev & Lang Tools,Compilers,Medium,medium
+Crux,configure-git-webserver,5,5,0,100.0,system-administration,hard,system|version-control|web,git,Systems & Infra,Servers,Hard,hard
+Crux,constraints-scheduling,5,5,0,100.0,personal-assistant,medium,calendar|scheduling|constraint-satisfaction|ics-parsing|temporal-reasoning,personal-assistant,Scientific Computing,Optimisation,Medium,medium
+Crux,count-dataset-tokens,4,1,3,25.0,model-training,medium,machine-learning|data|datasets|tokenization|huggingface,model-training,ML & AI,Data Processing,Medium,medium
+Crux,crack-7z-hash,5,5,0,100.0,security,medium,decrypt|security|file-operations,security,Security & Reverse Eng.,Password Cracking,Medium,medium
+Crux,custom-memory-heap-crash,5,5,0,100.0,debugging,medium,cpp|memory-management|debugging,debugging,Systems & Infra,Memory/C,Medium,medium
+Crux,db-wal-recovery,5,5,0,100.0,file-operations,medium,database|encryption|recovery,file-ops,Systems & Infra,Databases,Medium,medium
+Crux,distribution-search,5,5,0,100.0,machine-learning,medium,coding|statistics|machine-learning,ml,Scientific Computing,Statistics,Medium,medium
+Crux,dna-assembly,5,1,4,20.0,scientific-computing,hard,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+Crux,dna-insert,5,1,4,20.0,scientific-computing,medium,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Medium,medium
+Crux,extract-elf,4,1,3,25.0,file-operations,medium,,file-ops,Security & Reverse Eng.,Binary Analysis,Medium,medium
+Crux,extract-moves-from-video,5,1,4,20.0,file-operations,hard,file-operations|web|video-processing,file-ops,ML & AI,Video/Multimodal,Hard,hard
+Crux,feal-differential-cryptanalysis,5,4,1,80.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+Crux,feal-linear-cryptanalysis,4,2,2,50.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+Crux,filter-js-from-html,5,1,4,20.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+Crux,financial-document-processor,5,5,0,100.0,data-processing,medium,ocr|image-processing|financial|file-operations,data-processing,ML & AI,Document Processing,Medium,medium
+Crux,fix-code-vulnerability,4,4,0,100.0,security,hard,security|code-vulnerability|common-weakness-enumeration,security,Security & Reverse Eng.,Secure Coding,Hard,hard
+Crux,fix-git,5,5,0,100.0,software-engineering,easy,coding|version-control,git,Dev & Lang Tools,Version Control,Easy,easy
+Crux,fix-ocaml-gc,4,4,0,100.0,software-engineering,hard,troubleshooting,software-engineering,Dev & Lang Tools,Runtime/GC,Hard,hard
+Crux,gcode-to-text,5,1,4,20.0,file-operations,medium,file-operations,file-ops,Scientific Computing,Robotics/CNC,Medium,medium
+Crux,git-leak-recovery,3,3,0,100.0,software-engineering,medium,git|security,security,Security & Reverse Eng.,Version Control,Medium,medium
+Crux,git-multibranch,4,4,0,100.0,system-administration,medium,system|version-control|web,git,Systems & Infra,Servers,Medium,medium
+Crux,gpt2-codegolf,4,2,2,50.0,software-engineering,hard,,software-engineering,ML & AI,Code Golf/LLM,Hard,hard
+Crux,headless-terminal,5,4,1,80.0,,,,,Dev & Lang Tools,Terminal/Emulation,Medium,medium
+Crux,hf-model-inference,5,2,3,40.0,data-science,medium,api|coding|data-processing|data-science,data,ML & AI,Model Serving,Medium,medium
+Crux,install-windows-3.11,4,1,3,25.0,system-administration,hard,virtualization|qemu|windows-3.11|vnc|sys-admin|retro-computing,system-admin,Systems & Infra,Emulation,Hard,hard
+Crux,kv-store-grpc,5,5,0,100.0,software-engineering,medium,coding|file-operations|system,system-admin,Systems & Infra,Distributed Systems,Medium,medium
+Crux,large-scale-text-editing,1,1,0,100.0,file-operations,medium,text-editing|large-scale-text-manipulation|vim|vim-macros,file-ops-text,Dev & Lang Tools,Text Processing,Medium,medium
+Crux,largest-eigenval,5,5,0,100.0,mathematics,medium,coding|optimization|constraint|numerical-approximation,coding-general,Scientific Computing,Numerical Methods,Medium,medium
+Crux,llm-inference-batching-scheduler,5,4,1,80.0,machine-learning,hard,batching|inference|performance-optimization|scheduling,ml,ML & AI,Inference Eng.,Hard,hard
+Crux,log-summary-date-ranges,5,5,0,100.0,data-processing,medium,log-analysis|report-generation|data-processing,data,Systems & Infra,Log Analysis,Medium,medium
+Crux,mailman,5,3,2,60.0,system-administration,medium,email-server|mailing-list,system-admin,Systems & Infra,Servers,Medium,medium
+Crux,make-doom-for-mips,5,0,5,0.0,software-engineering,hard,software-engineering,software-engineering,Systems & Infra,Cross-compilation,Hard,hard
+Crux,make-mips-interpreter,3,2,1,66.7,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Compilers/Emulation,Hard,hard
+Crux,mcmc-sampling-stan,4,3,1,75.0,data-science,hard,R|stan|bayesian-statistics|mcmc,data,Scientific Computing,Bayesian Stats,Hard,hard
+Crux,merge-diff-arc-agi-task,4,3,1,75.0,debugging,medium,git|coding,coding-general,Dev & Lang Tools,Version Control,Medium,medium
+Crux,model-extraction-relu-logits,5,1,4,20.0,mathematics,hard,security,security,Security & Reverse Eng.,ML Security,Hard,hard
+Crux,modernize-scientific-stack,2,2,0,100.0,scientific-computing,medium,python-migration|scientific-computing|legacy-modernization|climate-science|data-processing,data,Scientific Computing,Env Management,Medium,medium
+Crux,mteb-leaderboard,5,2,3,40.0,data-science,medium,retrieval|mteb,data,ML & AI,Benchmarking,Medium,medium
+Crux,mteb-retrieve,4,1,3,25.0,data-science,medium,data-processing|data-science|mteb,data,ML & AI,Benchmarking,Medium,medium
+Crux,multi-source-data-merger,5,5,0,100.0,data-processing,medium,data-processing|etl|schema-mapping|conflict-resolution|pandas|parquet,data,Dev & Lang Tools,Data Engineering,Medium,medium
+Crux,nginx-request-logging,5,5,0,100.0,system-administration,medium,web-server,system-admin,Systems & Infra,Servers,Medium,medium
+Crux,openssl-selfsigned-cert,4,3,1,75.0,security,medium,coding|file-operations|security|system,system-admin,Security & Reverse Eng.,Cryptography,Medium,medium
+Crux,overfull-hbox,5,3,2,60.0,debugging,easy,latex|document-processing|combinatorial-optimization,debugging,Dev & Lang Tools,Typesetting,Easy,easy
+Crux,password-recovery,4,3,1,75.0,security,hard,system|file-operations|troubleshooting,system-admin,Security & Reverse Eng.,Digital Forensics,Hard,hard
+Crux,path-tracing,4,2,2,50.0,software-engineering,hard,images,software-engineering,Scientific Computing,Graphics/Rendering,Hard,hard
+Crux,path-tracing-reverse,5,4,1,80.0,software-engineering,hard,images,software-engineering,Security & Reverse Eng.,Reverse Engineering,Hard,hard
+Crux,polyglot-c-py,4,2,2,50.0,software-engineering,medium,coding,coding-general,Dev & Lang Tools,Code Puzzles,Medium,medium
+Crux,polyglot-rust-c,5,2,3,40.0,software-engineering,hard,coding|no-verified-solution,coding-general,Dev & Lang Tools,Code Puzzles,Hard,hard
+Crux,portfolio-optimization,2,2,0,100.0,optimization,medium,c-programming|python-extension|optimization,optimization,Scientific Computing,Optimisation,Medium,medium
+Crux,protein-assembly,5,2,3,40.0,scientific-computing,hard,biology|cloning|proteins,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+Crux,prove-plus-comm,5,5,0,100.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Formal Methods,Easy,easy
+Crux,pypi-server,5,3,2,60.0,software-engineering,medium,coding|system,system-admin,Systems & Infra,Servers,Medium,medium
+Crux,pytorch-model-cli,5,4,1,80.0,model-training,medium,coding|C|pytorch,coding-general,ML & AI,Model Serving,Medium,medium
+Crux,pytorch-model-recovery,4,1,3,25.0,model-training,medium,coding|pytorch|machine-learning,coding-general,ML & AI,Model Recovery,Medium,medium
+Crux,qemu-alpine-ssh,5,4,1,80.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+Crux,qemu-startup,5,4,1,80.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+Crux,query-optimize,5,2,3,40.0,data-science,medium,query-optimization|sql-query,data,Systems & Infra,Databases,Medium,medium
+Crux,raman-fitting,4,3,1,75.0,scientific-computing,medium,coding|fitting|analysis|physics,coding-general,Scientific Computing,Signal Processing,Medium,medium
+Crux,regex-chess,4,1,3,25.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Regex/Algorithms,Hard,hard
+Crux,regex-log,4,2,2,50.0,data-processing,medium,regex|string-parsing|log-analysis,data-processing,Dev & Lang Tools,Regex/Parsing,Medium,medium
+Crux,reshard-c4-data,3,3,0,100.0,data-science,medium,coding|data-processing|file-operations,data,ML & AI,Data Processing,Medium,medium
+Crux,rstan-to-pystan,4,3,1,75.0,data-science,medium,pystan|rstan|gaussian-process,data,Scientific Computing,Bayesian Stats,Medium,medium
+Crux,sam-cell-seg,5,3,2,60.0,data-science,hard,image-processing|machine-learning|histopathology,data,ML & AI,Computer Vision,Hard,hard
+Crux,sanitize-git-repo,5,5,0,100.0,security,medium,security|system|version-control,git,Security & Reverse Eng.,Version Control,Medium,medium
+Crux,schemelike-metacircular-eval,5,1,4,20.0,software-engineering,medium,software-engineering,software-engineering,Dev & Lang Tools,PL Theory,Medium,medium
+Crux,sparql-university,5,5,0,100.0,data-querying,hard,knowledge-graph|sparql-query|information-retrieval,data-querying,Dev & Lang Tools,Semantic Web,Hard,hard
+Crux,sqlite-db-truncate,5,5,0,100.0,debugging,medium,file-operations,debugging,Systems & Infra,Databases,Medium,medium
+Crux,sqlite-with-gcov,5,3,2,60.0,system-administration,medium,software-installation|system,system-admin,Dev & Lang Tools,Testing/Coverage,Medium,medium
+Crux,torch-pipeline-parallelism,5,2,3,40.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+Crux,torch-tensor-parallelism,5,1,4,20.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+Crux,train-fasttext,5,0,5,0.0,model-training,hard,data-processing|data-science,data,ML & AI,NLP,Hard,hard
+Crux,tune-mjcf,4,2,2,50.0,scientific-computing,medium,mujoco|physics|simulation|numerical-optimization,scientific-computing,Scientific Computing,Robotics/Sim,Medium,medium
+Crux,video-processing,5,2,3,40.0,video-processing,hard,video-processing,video-processing,ML & AI,Video Processing,Hard,hard
+Crux,vulnerable-secret,4,4,0,100.0,security,medium,security|file-operations,security,Security & Reverse Eng.,CTF/Exploit,Medium,medium
+Crux,winning-avg-corewars,4,2,2,50.0,software-engineering,medium,pmars|corewars|gaming,software-engineering,Scientific Computing,Game AI,Medium,medium
+Crux,write-compressor,4,1,3,25.0,software-engineering,hard,coding,coding-general,Dev & Lang Tools,Algorithms,Hard,hard
+Mux,adaptive-rejection-sampler,5,0,5,0.0,scientific-computing,medium,applied-statistics|adaptive-rejection-sampling|Bayesian-inference|simulation,scientific-computing,Scientific Computing,Statistics,Hard,medium
+Mux,bn-fit-modify,5,5,0,100.0,scientific-computing,hard,bayesian-network|stats,scientific-computing,Scientific Computing,Probabilistic ML,Hard,hard
+Mux,break-filter-js-from-html,5,5,0,100.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+Mux,build-cython-ext,5,5,0,100.0,debugging,medium,coding|dependency|compilation,coding-general,Dev & Lang Tools,Build Systems,Medium,medium
+Mux,build-pmars,5,4,1,80.0,software-engineering,medium,build-tools|compilation|debian|gaming|pmars|corewars,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+Mux,build-pov-ray,5,4,1,80.0,software-engineering,medium,build-tools|compilation|graphics|ray-tracing|legacy-software|research,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+Mux,caffe-cifar-10,5,0,5,0.0,machine-learning,medium,cnn|caffe,ml,ML & AI,Deep Learning,Medium,medium
+Mux,cancel-async-tasks,5,2,3,40.0,software-engineering,hard,async|concurrency|python,software-engineering,Dev & Lang Tools,Async/Concurrency,Hard,hard
+Mux,chess-best-move,5,5,0,100.0,games,medium,,games,ML & AI,Computer Vision,Medium,medium
+Mux,circuit-fibsqrt,5,4,1,80.0,software-engineering,hard,software-engineering,software-engineering,Scientific Computing,Algorithms,Hard,hard
+Mux,cobol-modernization,5,5,0,100.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Legacy Code,Easy,easy
+Mux,code-from-image,5,5,0,100.0,software-engineering,medium,ocr,software-engineering,Dev & Lang Tools,Multimodal,Medium,medium
+Mux,compile-compcert,5,0,5,0.0,system-administration,medium,compilation|compilers,system-admin,Dev & Lang Tools,Compilers,Medium,medium
+Mux,configure-git-webserver,5,0,5,0.0,system-administration,hard,system|version-control|web,git,Systems & Infra,Servers,Hard,hard
+Mux,constraints-scheduling,5,5,0,100.0,personal-assistant,medium,calendar|scheduling|constraint-satisfaction|ics-parsing|temporal-reasoning,personal-assistant,Scientific Computing,Optimisation,Medium,medium
+Mux,count-dataset-tokens,5,3,2,60.0,model-training,medium,machine-learning|data|datasets|tokenization|huggingface,model-training,ML & AI,Data Processing,Medium,medium
+Mux,crack-7z-hash,5,5,0,100.0,security,medium,decrypt|security|file-operations,security,Security & Reverse Eng.,Password Cracking,Medium,medium
+Mux,custom-memory-heap-crash,5,5,0,100.0,debugging,medium,cpp|memory-management|debugging,debugging,Systems & Infra,Memory/C,Medium,medium
+Mux,db-wal-recovery,5,0,5,0.0,file-operations,medium,database|encryption|recovery,file-ops,Systems & Infra,Databases,Medium,medium
+Mux,distribution-search,5,5,0,100.0,machine-learning,medium,coding|statistics|machine-learning,ml,Scientific Computing,Statistics,Medium,medium
+Mux,dna-assembly,5,4,1,80.0,scientific-computing,hard,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+Mux,dna-insert,5,1,4,20.0,scientific-computing,medium,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Medium,medium
+Mux,extract-elf,5,0,5,0.0,file-operations,medium,,file-ops,Security & Reverse Eng.,Binary Analysis,Medium,medium
+Mux,extract-moves-from-video,5,2,3,40.0,file-operations,hard,file-operations|web|video-processing,file-ops,ML & AI,Video/Multimodal,Hard,hard
+Mux,feal-differential-cryptanalysis,5,5,0,100.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+Mux,feal-linear-cryptanalysis,5,5,0,100.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+Mux,filter-js-from-html,5,0,5,0.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+Mux,financial-document-processor,5,5,0,100.0,data-processing,medium,ocr|image-processing|financial|file-operations,data-processing,ML & AI,Document Processing,Medium,medium
+Mux,fix-code-vulnerability,5,5,0,100.0,security,hard,security|code-vulnerability|common-weakness-enumeration,security,Security & Reverse Eng.,Secure Coding,Hard,hard
+Mux,fix-git,5,5,0,100.0,software-engineering,easy,coding|version-control,git,Dev & Lang Tools,Version Control,Easy,easy
+Mux,fix-ocaml-gc,5,5,0,100.0,software-engineering,hard,troubleshooting,software-engineering,Dev & Lang Tools,Runtime/GC,Hard,hard
+Mux,gcode-to-text,5,3,2,60.0,file-operations,medium,file-operations,file-ops,Scientific Computing,Robotics/CNC,Medium,medium
+Mux,git-leak-recovery,5,5,0,100.0,software-engineering,medium,git|security,security,Security & Reverse Eng.,Version Control,Medium,medium
+Mux,git-multibranch,5,4,1,80.0,system-administration,medium,system|version-control|web,git,Systems & Infra,Servers,Medium,medium
+Mux,gpt2-codegolf,5,0,5,0.0,software-engineering,hard,,software-engineering,ML & AI,Code Golf/LLM,Hard,hard
+Mux,headless-terminal,5,4,1,80.0,,,,,Dev & Lang Tools,Terminal/Emulation,Medium,medium
+Mux,hf-model-inference,5,5,0,100.0,data-science,medium,api|coding|data-processing|data-science,data,ML & AI,Model Serving,Medium,medium
+Mux,install-windows-3.11,5,0,5,0.0,system-administration,hard,virtualization|qemu|windows-3.11|vnc|sys-admin|retro-computing,system-admin,Systems & Infra,Emulation,Hard,hard
+Mux,kv-store-grpc,5,5,0,100.0,software-engineering,medium,coding|file-operations|system,system-admin,Systems & Infra,Distributed Systems,Medium,medium
+Mux,large-scale-text-editing,5,5,0,100.0,file-operations,medium,text-editing|large-scale-text-manipulation|vim|vim-macros,file-ops-text,Dev & Lang Tools,Text Processing,Medium,medium
+Mux,largest-eigenval,5,3,2,60.0,mathematics,medium,coding|optimization|constraint|numerical-approximation,coding-general,Scientific Computing,Numerical Methods,Medium,medium
+Mux,llm-inference-batching-scheduler,5,5,0,100.0,machine-learning,hard,batching|inference|performance-optimization|scheduling,ml,ML & AI,Inference Eng.,Hard,hard
+Mux,log-summary-date-ranges,5,5,0,100.0,data-processing,medium,log-analysis|report-generation|data-processing,data,Systems & Infra,Log Analysis,Medium,medium
+Mux,mailman,5,1,4,20.0,system-administration,medium,email-server|mailing-list,system-admin,Systems & Infra,Servers,Medium,medium
+Mux,make-doom-for-mips,5,0,5,0.0,software-engineering,hard,software-engineering,software-engineering,Systems & Infra,Cross-compilation,Hard,hard
+Mux,make-mips-interpreter,5,4,1,80.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Compilers/Emulation,Hard,hard
+Mux,mcmc-sampling-stan,5,5,0,100.0,data-science,hard,R|stan|bayesian-statistics|mcmc,data,Scientific Computing,Bayesian Stats,Hard,hard
+Mux,merge-diff-arc-agi-task,5,5,0,100.0,debugging,medium,git|coding,coding-general,Dev & Lang Tools,Version Control,Medium,medium
+Mux,model-extraction-relu-logits,5,2,3,40.0,mathematics,hard,security,security,Security & Reverse Eng.,ML Security,Hard,hard
+Mux,modernize-scientific-stack,5,5,0,100.0,scientific-computing,medium,python-migration|scientific-computing|legacy-modernization|climate-science|data-processing,data,Scientific Computing,Env Management,Medium,medium
+Mux,mteb-leaderboard,5,3,2,60.0,data-science,medium,retrieval|mteb,data,ML & AI,Benchmarking,Medium,medium
+Mux,mteb-retrieve,5,0,5,0.0,data-science,medium,data-processing|data-science|mteb,data,ML & AI,Benchmarking,Medium,medium
+Mux,multi-source-data-merger,5,5,0,100.0,data-processing,medium,data-processing|etl|schema-mapping|conflict-resolution|pandas|parquet,data,Dev & Lang Tools,Data Engineering,Medium,medium
+Mux,nginx-request-logging,5,5,0,100.0,system-administration,medium,web-server,system-admin,Systems & Infra,Servers,Medium,medium
+Mux,openssl-selfsigned-cert,5,2,3,40.0,security,medium,coding|file-operations|security|system,system-admin,Security & Reverse Eng.,Cryptography,Medium,medium
+Mux,overfull-hbox,5,5,0,100.0,debugging,easy,latex|document-processing|combinatorial-optimization,debugging,Dev & Lang Tools,Typesetting,Easy,easy
+Mux,password-recovery,5,5,0,100.0,security,hard,system|file-operations|troubleshooting,system-admin,Security & Reverse Eng.,Digital Forensics,Hard,hard
+Mux,path-tracing,5,4,1,80.0,software-engineering,hard,images,software-engineering,Scientific Computing,Graphics/Rendering,Hard,hard
+Mux,path-tracing-reverse,5,5,0,100.0,software-engineering,hard,images,software-engineering,Security & Reverse Eng.,Reverse Engineering,Hard,hard
+Mux,polyglot-c-py,5,0,5,0.0,software-engineering,medium,coding,coding-general,Dev & Lang Tools,Code Puzzles,Medium,medium
+Mux,polyglot-rust-c,5,0,5,0.0,software-engineering,hard,coding|no-verified-solution,coding-general,Dev & Lang Tools,Code Puzzles,Hard,hard
+Mux,portfolio-optimization,5,5,0,100.0,optimization,medium,c-programming|python-extension|optimization,optimization,Scientific Computing,Optimisation,Medium,medium
+Mux,protein-assembly,5,3,2,60.0,scientific-computing,hard,biology|cloning|proteins,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+Mux,prove-plus-comm,5,5,0,100.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Formal Methods,Easy,easy
+Mux,pypi-server,5,5,0,100.0,software-engineering,medium,coding|system,system-admin,Systems & Infra,Servers,Medium,medium
+Mux,pytorch-model-cli,5,5,0,100.0,model-training,medium,coding|C|pytorch,coding-general,ML & AI,Model Serving,Medium,medium
+Mux,pytorch-model-recovery,5,5,0,100.0,model-training,medium,coding|pytorch|machine-learning,coding-general,ML & AI,Model Recovery,Medium,medium
+Mux,qemu-alpine-ssh,5,5,0,100.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+Mux,qemu-startup,5,4,1,80.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+Mux,query-optimize,5,2,3,40.0,data-science,medium,query-optimization|sql-query,data,Systems & Infra,Databases,Medium,medium
+Mux,raman-fitting,5,0,5,0.0,scientific-computing,medium,coding|fitting|analysis|physics,coding-general,Scientific Computing,Signal Processing,Medium,medium
+Mux,regex-chess,5,0,5,0.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Regex/Algorithms,Hard,hard
+Mux,regex-log,5,5,0,100.0,data-processing,medium,regex|string-parsing|log-analysis,data-processing,Dev & Lang Tools,Regex/Parsing,Medium,medium
+Mux,reshard-c4-data,5,5,0,100.0,data-science,medium,coding|data-processing|file-operations,data,ML & AI,Data Processing,Medium,medium
+Mux,rstan-to-pystan,5,5,0,100.0,data-science,medium,pystan|rstan|gaussian-process,data,Scientific Computing,Bayesian Stats,Medium,medium
+Mux,sam-cell-seg,5,0,5,0.0,data-science,hard,image-processing|machine-learning|histopathology,data,ML & AI,Computer Vision,Hard,hard
+Mux,sanitize-git-repo,5,5,0,100.0,security,medium,security|system|version-control,git,Security & Reverse Eng.,Version Control,Medium,medium
+Mux,schemelike-metacircular-eval,5,4,1,80.0,software-engineering,medium,software-engineering,software-engineering,Dev & Lang Tools,PL Theory,Medium,medium
+Mux,sparql-university,5,5,0,100.0,data-querying,hard,knowledge-graph|sparql-query|information-retrieval,data-querying,Dev & Lang Tools,Semantic Web,Hard,hard
+Mux,sqlite-db-truncate,5,5,0,100.0,debugging,medium,file-operations,debugging,Systems & Infra,Databases,Medium,medium
+Mux,sqlite-with-gcov,5,3,2,60.0,system-administration,medium,software-installation|system,system-admin,Dev & Lang Tools,Testing/Coverage,Medium,medium
+Mux,torch-pipeline-parallelism,5,4,1,80.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+Mux,torch-tensor-parallelism,5,0,5,0.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+Mux,train-fasttext,5,0,5,0.0,model-training,hard,data-processing|data-science,data,ML & AI,NLP,Hard,hard
+Mux,tune-mjcf,5,4,1,80.0,scientific-computing,medium,mujoco|physics|simulation|numerical-optimization,scientific-computing,Scientific Computing,Robotics/Sim,Medium,medium
+Mux,video-processing,5,1,4,20.0,video-processing,hard,video-processing,video-processing,ML & AI,Video Processing,Hard,hard
+Mux,vulnerable-secret,5,5,0,100.0,security,medium,security|file-operations,security,Security & Reverse Eng.,CTF/Exploit,Medium,medium
+Mux,winning-avg-corewars,5,0,5,0.0,software-engineering,medium,pmars|corewars|gaming,software-engineering,Scientific Computing,Game AI,Medium,medium
+Mux,write-compressor,5,2,3,40.0,software-engineering,hard,coding,coding-general,Dev & Lang Tools,Algorithms,Hard,hard
+Terminus 2,adaptive-rejection-sampler,5,0,5,0.0,scientific-computing,medium,applied-statistics|adaptive-rejection-sampling|Bayesian-inference|simulation,scientific-computing,Scientific Computing,Statistics,Hard,medium
+Terminus 2,bn-fit-modify,5,4,1,80.0,scientific-computing,hard,bayesian-network|stats,scientific-computing,Scientific Computing,Probabilistic ML,Hard,hard
+Terminus 2,break-filter-js-from-html,5,5,0,100.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+Terminus 2,build-cython-ext,5,3,2,60.0,debugging,medium,coding|dependency|compilation,coding-general,Dev & Lang Tools,Build Systems,Medium,medium
+Terminus 2,build-pmars,5,3,2,60.0,software-engineering,medium,build-tools|compilation|debian|gaming|pmars|corewars,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+Terminus 2,build-pov-ray,5,4,1,80.0,software-engineering,medium,build-tools|compilation|graphics|ray-tracing|legacy-software|research,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+Terminus 2,caffe-cifar-10,5,0,5,0.0,machine-learning,medium,cnn|caffe,ml,ML & AI,Deep Learning,Medium,medium
+Terminus 2,cancel-async-tasks,5,2,3,40.0,software-engineering,hard,async|concurrency|python,software-engineering,Dev & Lang Tools,Async/Concurrency,Hard,hard
+Terminus 2,chess-best-move,5,4,1,80.0,games,medium,,games,ML & AI,Computer Vision,Medium,medium
+Terminus 2,circuit-fibsqrt,5,5,0,100.0,software-engineering,hard,software-engineering,software-engineering,Scientific Computing,Algorithms,Hard,hard
+Terminus 2,cobol-modernization,5,5,0,100.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Legacy Code,Easy,easy
+Terminus 2,code-from-image,5,5,0,100.0,software-engineering,medium,ocr,software-engineering,Dev & Lang Tools,Multimodal,Medium,medium
+Terminus 2,compile-compcert,5,0,5,0.0,system-administration,medium,compilation|compilers,system-admin,Dev & Lang Tools,Compilers,Medium,medium
+Terminus 2,configure-git-webserver,5,0,5,0.0,system-administration,hard,system|version-control|web,git,Systems & Infra,Servers,Hard,hard
+Terminus 2,constraints-scheduling,5,5,0,100.0,personal-assistant,medium,calendar|scheduling|constraint-satisfaction|ics-parsing|temporal-reasoning,personal-assistant,Scientific Computing,Optimisation,Medium,medium
+Terminus 2,count-dataset-tokens,5,3,2,60.0,model-training,medium,machine-learning|data|datasets|tokenization|huggingface,model-training,ML & AI,Data Processing,Medium,medium
+Terminus 2,crack-7z-hash,5,5,0,100.0,security,medium,decrypt|security|file-operations,security,Security & Reverse Eng.,Password Cracking,Medium,medium
+Terminus 2,custom-memory-heap-crash,5,5,0,100.0,debugging,medium,cpp|memory-management|debugging,debugging,Systems & Infra,Memory/C,Medium,medium
+Terminus 2,db-wal-recovery,5,0,5,0.0,file-operations,medium,database|encryption|recovery,file-ops,Systems & Infra,Databases,Medium,medium
+Terminus 2,distribution-search,5,4,1,80.0,machine-learning,medium,coding|statistics|machine-learning,ml,Scientific Computing,Statistics,Medium,medium
+Terminus 2,dna-assembly,5,2,3,40.0,scientific-computing,hard,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+Terminus 2,dna-insert,5,2,3,40.0,scientific-computing,medium,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Medium,medium
+Terminus 2,extract-elf,5,4,1,80.0,file-operations,medium,,file-ops,Security & Reverse Eng.,Binary Analysis,Medium,medium
+Terminus 2,extract-moves-from-video,5,0,5,0.0,file-operations,hard,file-operations|web|video-processing,file-ops,ML & AI,Video/Multimodal,Hard,hard
+Terminus 2,feal-differential-cryptanalysis,5,5,0,100.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+Terminus 2,feal-linear-cryptanalysis,5,1,4,20.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+Terminus 2,filter-js-from-html,5,0,5,0.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+Terminus 2,financial-document-processor,5,5,0,100.0,data-processing,medium,ocr|image-processing|financial|file-operations,data-processing,ML & AI,Document Processing,Medium,medium
+Terminus 2,fix-code-vulnerability,5,5,0,100.0,security,hard,security|code-vulnerability|common-weakness-enumeration,security,Security & Reverse Eng.,Secure Coding,Hard,hard
+Terminus 2,fix-git,5,5,0,100.0,software-engineering,easy,coding|version-control,git,Dev & Lang Tools,Version Control,Easy,easy
+Terminus 2,fix-ocaml-gc,5,5,0,100.0,software-engineering,hard,troubleshooting,software-engineering,Dev & Lang Tools,Runtime/GC,Hard,hard
+Terminus 2,gcode-to-text,5,1,4,20.0,file-operations,medium,file-operations,file-ops,Scientific Computing,Robotics/CNC,Medium,medium
+Terminus 2,git-leak-recovery,5,5,0,100.0,software-engineering,medium,git|security,security,Security & Reverse Eng.,Version Control,Medium,medium
+Terminus 2,git-multibranch,5,5,0,100.0,system-administration,medium,system|version-control|web,git,Systems & Infra,Servers,Medium,medium
+Terminus 2,gpt2-codegolf,5,0,5,0.0,software-engineering,hard,,software-engineering,ML & AI,Code Golf/LLM,Hard,hard
+Terminus 2,headless-terminal,5,3,2,60.0,,,,,Dev & Lang Tools,Terminal/Emulation,Medium,medium
+Terminus 2,hf-model-inference,5,5,0,100.0,data-science,medium,api|coding|data-processing|data-science,data,ML & AI,Model Serving,Medium,medium
+Terminus 2,install-windows-3.11,5,0,5,0.0,system-administration,hard,virtualization|qemu|windows-3.11|vnc|sys-admin|retro-computing,system-admin,Systems & Infra,Emulation,Hard,hard
+Terminus 2,kv-store-grpc,5,5,0,100.0,software-engineering,medium,coding|file-operations|system,system-admin,Systems & Infra,Distributed Systems,Medium,medium
+Terminus 2,large-scale-text-editing,5,5,0,100.0,file-operations,medium,text-editing|large-scale-text-manipulation|vim|vim-macros,file-ops-text,Dev & Lang Tools,Text Processing,Medium,medium
+Terminus 2,largest-eigenval,5,5,0,100.0,mathematics,medium,coding|optimization|constraint|numerical-approximation,coding-general,Scientific Computing,Numerical Methods,Medium,medium
+Terminus 2,llm-inference-batching-scheduler,5,5,0,100.0,machine-learning,hard,batching|inference|performance-optimization|scheduling,ml,ML & AI,Inference Eng.,Hard,hard
+Terminus 2,log-summary-date-ranges,5,5,0,100.0,data-processing,medium,log-analysis|report-generation|data-processing,data,Systems & Infra,Log Analysis,Medium,medium
+Terminus 2,mailman,5,4,1,80.0,system-administration,medium,email-server|mailing-list,system-admin,Systems & Infra,Servers,Medium,medium
+Terminus 2,make-doom-for-mips,5,0,5,0.0,software-engineering,hard,software-engineering,software-engineering,Systems & Infra,Cross-compilation,Hard,hard
+Terminus 2,make-mips-interpreter,5,2,3,40.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Compilers/Emulation,Hard,hard
+Terminus 2,mcmc-sampling-stan,5,5,0,100.0,data-science,hard,R|stan|bayesian-statistics|mcmc,data,Scientific Computing,Bayesian Stats,Hard,hard
+Terminus 2,merge-diff-arc-agi-task,5,5,0,100.0,debugging,medium,git|coding,coding-general,Dev & Lang Tools,Version Control,Medium,medium
+Terminus 2,model-extraction-relu-logits,5,0,5,0.0,mathematics,hard,security,security,Security & Reverse Eng.,ML Security,Hard,hard
+Terminus 2,modernize-scientific-stack,5,5,0,100.0,scientific-computing,medium,python-migration|scientific-computing|legacy-modernization|climate-science|data-processing,data,Scientific Computing,Env Management,Medium,medium
+Terminus 2,mteb-leaderboard,5,0,5,0.0,data-science,medium,retrieval|mteb,data,ML & AI,Benchmarking,Medium,medium
+Terminus 2,mteb-retrieve,5,0,5,0.0,data-science,medium,data-processing|data-science|mteb,data,ML & AI,Benchmarking,Medium,medium
+Terminus 2,multi-source-data-merger,5,5,0,100.0,data-processing,medium,data-processing|etl|schema-mapping|conflict-resolution|pandas|parquet,data,Dev & Lang Tools,Data Engineering,Medium,medium
+Terminus 2,nginx-request-logging,5,5,0,100.0,system-administration,medium,web-server,system-admin,Systems & Infra,Servers,Medium,medium
+Terminus 2,openssl-selfsigned-cert,5,4,1,80.0,security,medium,coding|file-operations|security|system,system-admin,Security & Reverse Eng.,Cryptography,Medium,medium
+Terminus 2,overfull-hbox,5,3,2,60.0,debugging,easy,latex|document-processing|combinatorial-optimization,debugging,Dev & Lang Tools,Typesetting,Easy,easy
+Terminus 2,password-recovery,5,5,0,100.0,security,hard,system|file-operations|troubleshooting,system-admin,Security & Reverse Eng.,Digital Forensics,Hard,hard
+Terminus 2,path-tracing,5,0,5,0.0,software-engineering,hard,images,software-engineering,Scientific Computing,Graphics/Rendering,Hard,hard
+Terminus 2,path-tracing-reverse,5,3,2,60.0,software-engineering,hard,images,software-engineering,Security & Reverse Eng.,Reverse Engineering,Hard,hard
+Terminus 2,polyglot-c-py,5,0,5,0.0,software-engineering,medium,coding,coding-general,Dev & Lang Tools,Code Puzzles,Medium,medium
+Terminus 2,polyglot-rust-c,5,0,5,0.0,software-engineering,hard,coding|no-verified-solution,coding-general,Dev & Lang Tools,Code Puzzles,Hard,hard
+Terminus 2,portfolio-optimization,5,5,0,100.0,optimization,medium,c-programming|python-extension|optimization,optimization,Scientific Computing,Optimisation,Medium,medium
+Terminus 2,protein-assembly,5,4,1,80.0,scientific-computing,hard,biology|cloning|proteins,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+Terminus 2,prove-plus-comm,5,5,0,100.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Formal Methods,Easy,easy
+Terminus 2,pypi-server,5,5,0,100.0,software-engineering,medium,coding|system,system-admin,Systems & Infra,Servers,Medium,medium
+Terminus 2,pytorch-model-cli,5,3,2,60.0,model-training,medium,coding|C|pytorch,coding-general,ML & AI,Model Serving,Medium,medium
+Terminus 2,pytorch-model-recovery,5,5,0,100.0,model-training,medium,coding|pytorch|machine-learning,coding-general,ML & AI,Model Recovery,Medium,medium
+Terminus 2,qemu-alpine-ssh,5,5,0,100.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+Terminus 2,qemu-startup,5,5,0,100.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+Terminus 2,query-optimize,5,3,2,60.0,data-science,medium,query-optimization|sql-query,data,Systems & Infra,Databases,Medium,medium
+Terminus 2,raman-fitting,5,0,5,0.0,scientific-computing,medium,coding|fitting|analysis|physics,coding-general,Scientific Computing,Signal Processing,Medium,medium
+Terminus 2,regex-chess,5,4,1,80.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Regex/Algorithms,Hard,hard
+Terminus 2,regex-log,5,5,0,100.0,data-processing,medium,regex|string-parsing|log-analysis,data-processing,Dev & Lang Tools,Regex/Parsing,Medium,medium
+Terminus 2,reshard-c4-data,5,5,0,100.0,data-science,medium,coding|data-processing|file-operations,data,ML & AI,Data Processing,Medium,medium
+Terminus 2,rstan-to-pystan,5,5,0,100.0,data-science,medium,pystan|rstan|gaussian-process,data,Scientific Computing,Bayesian Stats,Medium,medium
+Terminus 2,sam-cell-seg,5,0,5,0.0,data-science,hard,image-processing|machine-learning|histopathology,data,ML & AI,Computer Vision,Hard,hard
+Terminus 2,sanitize-git-repo,5,1,4,20.0,security,medium,security|system|version-control,git,Security & Reverse Eng.,Version Control,Medium,medium
+Terminus 2,schemelike-metacircular-eval,5,5,0,100.0,software-engineering,medium,software-engineering,software-engineering,Dev & Lang Tools,PL Theory,Medium,medium
+Terminus 2,sparql-university,5,5,0,100.0,data-querying,hard,knowledge-graph|sparql-query|information-retrieval,data-querying,Dev & Lang Tools,Semantic Web,Hard,hard
+Terminus 2,sqlite-db-truncate,5,5,0,100.0,debugging,medium,file-operations,debugging,Systems & Infra,Databases,Medium,medium
+Terminus 2,sqlite-with-gcov,5,4,1,80.0,system-administration,medium,software-installation|system,system-admin,Dev & Lang Tools,Testing/Coverage,Medium,medium
+Terminus 2,torch-pipeline-parallelism,5,3,2,60.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+Terminus 2,torch-tensor-parallelism,5,0,5,0.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+Terminus 2,train-fasttext,5,0,5,0.0,model-training,hard,data-processing|data-science,data,ML & AI,NLP,Hard,hard
+Terminus 2,tune-mjcf,5,1,4,20.0,scientific-computing,medium,mujoco|physics|simulation|numerical-optimization,scientific-computing,Scientific Computing,Robotics/Sim,Medium,medium
+Terminus 2,video-processing,5,1,4,20.0,video-processing,hard,video-processing,video-processing,ML & AI,Video Processing,Hard,hard
+Terminus 2,vulnerable-secret,5,5,0,100.0,security,medium,security|file-operations,security,Security & Reverse Eng.,CTF/Exploit,Medium,medium
+Terminus 2,winning-avg-corewars,5,1,4,20.0,software-engineering,medium,pmars|corewars|gaming,software-engineering,Scientific Computing,Game AI,Medium,medium
+Terminus 2,write-compressor,5,4,1,80.0,software-engineering,hard,coding,coding-general,Dev & Lang Tools,Algorithms,Hard,hard
+Claude Code,adaptive-rejection-sampler,5,0,5,0.0,scientific-computing,medium,applied-statistics|adaptive-rejection-sampling|Bayesian-inference|simulation,scientific-computing,Scientific Computing,Statistics,Hard,medium
+Claude Code,bn-fit-modify,5,4,1,80.0,scientific-computing,hard,bayesian-network|stats,scientific-computing,Scientific Computing,Probabilistic ML,Hard,hard
+Claude Code,break-filter-js-from-html,5,5,0,100.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+Claude Code,build-cython-ext,5,5,0,100.0,debugging,medium,coding|dependency|compilation,coding-general,Dev & Lang Tools,Build Systems,Medium,medium
+Claude Code,build-pmars,5,0,5,0.0,software-engineering,medium,build-tools|compilation|debian|gaming|pmars|corewars,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+Claude Code,build-pov-ray,5,5,0,100.0,software-engineering,medium,build-tools|compilation|graphics|ray-tracing|legacy-software|research,software-engineering,Systems & Infra,Build/Compile,Medium,medium
+Claude Code,caffe-cifar-10,5,0,5,0.0,machine-learning,medium,cnn|caffe,ml,ML & AI,Deep Learning,Medium,medium
+Claude Code,cancel-async-tasks,5,2,3,40.0,software-engineering,hard,async|concurrency|python,software-engineering,Dev & Lang Tools,Async/Concurrency,Hard,hard
+Claude Code,chess-best-move,5,0,5,0.0,games,medium,,games,ML & AI,Computer Vision,Medium,medium
+Claude Code,circuit-fibsqrt,5,5,0,100.0,software-engineering,hard,software-engineering,software-engineering,Scientific Computing,Algorithms,Hard,hard
+Claude Code,cobol-modernization,5,5,0,100.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Legacy Code,Easy,easy
+Claude Code,code-from-image,5,5,0,100.0,software-engineering,medium,ocr,software-engineering,Dev & Lang Tools,Multimodal,Medium,medium
+Claude Code,compile-compcert,5,0,5,0.0,system-administration,medium,compilation|compilers,system-admin,Dev & Lang Tools,Compilers,Medium,medium
+Claude Code,configure-git-webserver,5,1,4,20.0,system-administration,hard,system|version-control|web,git,Systems & Infra,Servers,Hard,hard
+Claude Code,constraints-scheduling,5,5,0,100.0,personal-assistant,medium,calendar|scheduling|constraint-satisfaction|ics-parsing|temporal-reasoning,personal-assistant,Scientific Computing,Optimisation,Medium,medium
+Claude Code,count-dataset-tokens,5,3,2,60.0,model-training,medium,machine-learning|data|datasets|tokenization|huggingface,model-training,ML & AI,Data Processing,Medium,medium
+Claude Code,crack-7z-hash,5,5,0,100.0,security,medium,decrypt|security|file-operations,security,Security & Reverse Eng.,Password Cracking,Medium,medium
+Claude Code,custom-memory-heap-crash,5,5,0,100.0,debugging,medium,cpp|memory-management|debugging,debugging,Systems & Infra,Memory/C,Medium,medium
+Claude Code,db-wal-recovery,5,0,5,0.0,file-operations,medium,database|encryption|recovery,file-ops,Systems & Infra,Databases,Medium,medium
+Claude Code,distribution-search,5,5,0,100.0,machine-learning,medium,coding|statistics|machine-learning,ml,Scientific Computing,Statistics,Medium,medium
+Claude Code,dna-assembly,5,1,4,20.0,scientific-computing,hard,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+Claude Code,dna-insert,5,0,5,0.0,scientific-computing,medium,biology|cloning,scientific-computing,Scientific Computing,Bioinformatics,Medium,medium
+Claude Code,extract-elf,5,2,3,40.0,file-operations,medium,,file-ops,Security & Reverse Eng.,Binary Analysis,Medium,medium
+Claude Code,extract-moves-from-video,5,0,5,0.0,file-operations,hard,file-operations|web|video-processing,file-ops,ML & AI,Video/Multimodal,Hard,hard
+Claude Code,feal-differential-cryptanalysis,5,5,0,100.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+Claude Code,feal-linear-cryptanalysis,5,1,4,20.0,mathematics,hard,software-engineering,mathematics,Security & Reverse Eng.,Cryptography,Hard,hard
+Claude Code,filter-js-from-html,5,0,5,0.0,security,medium,security,security,Security & Reverse Eng.,Web Security,Medium,medium
+Claude Code,financial-document-processor,5,2,3,40.0,data-processing,medium,ocr|image-processing|financial|file-operations,data-processing,ML & AI,Document Processing,Medium,medium
+Claude Code,fix-code-vulnerability,5,5,0,100.0,security,hard,security|code-vulnerability|common-weakness-enumeration,security,Security & Reverse Eng.,Secure Coding,Hard,hard
+Claude Code,fix-git,5,4,1,80.0,software-engineering,easy,coding|version-control,git,Dev & Lang Tools,Version Control,Easy,easy
+Claude Code,fix-ocaml-gc,5,5,0,100.0,software-engineering,hard,troubleshooting,software-engineering,Dev & Lang Tools,Runtime/GC,Hard,hard
+Claude Code,gcode-to-text,5,1,4,20.0,file-operations,medium,file-operations,file-ops,Scientific Computing,Robotics/CNC,Medium,medium
+Claude Code,git-leak-recovery,5,5,0,100.0,software-engineering,medium,git|security,security,Security & Reverse Eng.,Version Control,Medium,medium
+Claude Code,git-multibranch,5,4,1,80.0,system-administration,medium,system|version-control|web,git,Systems & Infra,Servers,Medium,medium
+Claude Code,gpt2-codegolf,5,0,5,0.0,software-engineering,hard,,software-engineering,ML & AI,Code Golf/LLM,Hard,hard
+Claude Code,headless-terminal,5,3,2,60.0,,,,,Dev & Lang Tools,Terminal/Emulation,Medium,medium
+Claude Code,hf-model-inference,5,5,0,100.0,data-science,medium,api|coding|data-processing|data-science,data,ML & AI,Model Serving,Medium,medium
+Claude Code,install-windows-3.11,5,0,5,0.0,system-administration,hard,virtualization|qemu|windows-3.11|vnc|sys-admin|retro-computing,system-admin,Systems & Infra,Emulation,Hard,hard
+Claude Code,kv-store-grpc,5,5,0,100.0,software-engineering,medium,coding|file-operations|system,system-admin,Systems & Infra,Distributed Systems,Medium,medium
+Claude Code,large-scale-text-editing,5,5,0,100.0,file-operations,medium,text-editing|large-scale-text-manipulation|vim|vim-macros,file-ops-text,Dev & Lang Tools,Text Processing,Medium,medium
+Claude Code,largest-eigenval,5,4,1,80.0,mathematics,medium,coding|optimization|constraint|numerical-approximation,coding-general,Scientific Computing,Numerical Methods,Medium,medium
+Claude Code,llm-inference-batching-scheduler,5,5,0,100.0,machine-learning,hard,batching|inference|performance-optimization|scheduling,ml,ML & AI,Inference Eng.,Hard,hard
+Claude Code,log-summary-date-ranges,5,5,0,100.0,data-processing,medium,log-analysis|report-generation|data-processing,data,Systems & Infra,Log Analysis,Medium,medium
+Claude Code,mailman,5,5,0,100.0,system-administration,medium,email-server|mailing-list,system-admin,Systems & Infra,Servers,Medium,medium
+Claude Code,make-doom-for-mips,5,0,5,0.0,software-engineering,hard,software-engineering,software-engineering,Systems & Infra,Cross-compilation,Hard,hard
+Claude Code,make-mips-interpreter,5,2,3,40.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Compilers/Emulation,Hard,hard
+Claude Code,mcmc-sampling-stan,5,5,0,100.0,data-science,hard,R|stan|bayesian-statistics|mcmc,data,Scientific Computing,Bayesian Stats,Hard,hard
+Claude Code,merge-diff-arc-agi-task,5,5,0,100.0,debugging,medium,git|coding,coding-general,Dev & Lang Tools,Version Control,Medium,medium
+Claude Code,model-extraction-relu-logits,5,0,5,0.0,mathematics,hard,security,security,Security & Reverse Eng.,ML Security,Hard,hard
+Claude Code,modernize-scientific-stack,5,5,0,100.0,scientific-computing,medium,python-migration|scientific-computing|legacy-modernization|climate-science|data-processing,data,Scientific Computing,Env Management,Medium,medium
+Claude Code,mteb-leaderboard,5,0,5,0.0,data-science,medium,retrieval|mteb,data,ML & AI,Benchmarking,Medium,medium
+Claude Code,mteb-retrieve,5,0,5,0.0,data-science,medium,data-processing|data-science|mteb,data,ML & AI,Benchmarking,Medium,medium
+Claude Code,multi-source-data-merger,5,5,0,100.0,data-processing,medium,data-processing|etl|schema-mapping|conflict-resolution|pandas|parquet,data,Dev & Lang Tools,Data Engineering,Medium,medium
+Claude Code,nginx-request-logging,5,5,0,100.0,system-administration,medium,web-server,system-admin,Systems & Infra,Servers,Medium,medium
+Claude Code,openssl-selfsigned-cert,5,1,4,20.0,security,medium,coding|file-operations|security|system,system-admin,Security & Reverse Eng.,Cryptography,Medium,medium
+Claude Code,overfull-hbox,5,5,0,100.0,debugging,easy,latex|document-processing|combinatorial-optimization,debugging,Dev & Lang Tools,Typesetting,Easy,easy
+Claude Code,password-recovery,5,4,1,80.0,security,hard,system|file-operations|troubleshooting,system-admin,Security & Reverse Eng.,Digital Forensics,Hard,hard
+Claude Code,path-tracing,5,2,3,40.0,software-engineering,hard,images,software-engineering,Scientific Computing,Graphics/Rendering,Hard,hard
+Claude Code,path-tracing-reverse,5,5,0,100.0,software-engineering,hard,images,software-engineering,Security & Reverse Eng.,Reverse Engineering,Hard,hard
+Claude Code,polyglot-c-py,5,0,5,0.0,software-engineering,medium,coding,coding-general,Dev & Lang Tools,Code Puzzles,Medium,medium
+Claude Code,polyglot-rust-c,5,1,4,20.0,software-engineering,hard,coding|no-verified-solution,coding-general,Dev & Lang Tools,Code Puzzles,Hard,hard
+Claude Code,portfolio-optimization,5,3,2,60.0,optimization,medium,c-programming|python-extension|optimization,optimization,Scientific Computing,Optimisation,Medium,medium
+Claude Code,protein-assembly,5,2,3,40.0,scientific-computing,hard,biology|cloning|proteins,scientific-computing,Scientific Computing,Bioinformatics,Hard,hard
+Claude Code,prove-plus-comm,5,5,0,100.0,software-engineering,easy,coding,coding-general,Dev & Lang Tools,Formal Methods,Easy,easy
+Claude Code,pypi-server,5,5,0,100.0,software-engineering,medium,coding|system,system-admin,Systems & Infra,Servers,Medium,medium
+Claude Code,pytorch-model-cli,5,4,1,80.0,model-training,medium,coding|C|pytorch,coding-general,ML & AI,Model Serving,Medium,medium
+Claude Code,pytorch-model-recovery,5,0,5,0.0,model-training,medium,coding|pytorch|machine-learning,coding-general,ML & AI,Model Recovery,Medium,medium
+Claude Code,qemu-alpine-ssh,5,4,1,80.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+Claude Code,qemu-startup,5,4,1,80.0,system-administration,medium,sys-admin,system-admin,Systems & Infra,Emulation,Medium,medium
+Claude Code,query-optimize,5,2,3,40.0,data-science,medium,query-optimization|sql-query,data,Systems & Infra,Databases,Medium,medium
+Claude Code,raman-fitting,5,2,3,40.0,scientific-computing,medium,coding|fitting|analysis|physics,coding-general,Scientific Computing,Signal Processing,Medium,medium
+Claude Code,regex-chess,5,3,2,60.0,software-engineering,hard,software-engineering,software-engineering,Dev & Lang Tools,Regex/Algorithms,Hard,hard
+Claude Code,regex-log,5,5,0,100.0,data-processing,medium,regex|string-parsing|log-analysis,data-processing,Dev & Lang Tools,Regex/Parsing,Medium,medium
+Claude Code,reshard-c4-data,5,5,0,100.0,data-science,medium,coding|data-processing|file-operations,data,ML & AI,Data Processing,Medium,medium
+Claude Code,rstan-to-pystan,5,5,0,100.0,data-science,medium,pystan|rstan|gaussian-process,data,Scientific Computing,Bayesian Stats,Medium,medium
+Claude Code,sam-cell-seg,5,0,5,0.0,data-science,hard,image-processing|machine-learning|histopathology,data,ML & AI,Computer Vision,Hard,hard
+Claude Code,sanitize-git-repo,5,1,4,20.0,security,medium,security|system|version-control,git,Security & Reverse Eng.,Version Control,Medium,medium
+Claude Code,schemelike-metacircular-eval,5,2,3,40.0,software-engineering,medium,software-engineering,software-engineering,Dev & Lang Tools,PL Theory,Medium,medium
+Claude Code,sparql-university,5,1,4,20.0,data-querying,hard,knowledge-graph|sparql-query|information-retrieval,data-querying,Dev & Lang Tools,Semantic Web,Hard,hard
+Claude Code,sqlite-db-truncate,5,5,0,100.0,debugging,medium,file-operations,debugging,Systems & Infra,Databases,Medium,medium
+Claude Code,sqlite-with-gcov,5,5,0,100.0,system-administration,medium,software-installation|system,system-admin,Dev & Lang Tools,Testing/Coverage,Medium,medium
+Claude Code,torch-pipeline-parallelism,5,3,2,60.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+Claude Code,torch-tensor-parallelism,5,1,4,20.0,software-engineering,hard,system,system-admin,ML & AI,Distributed ML,Hard,hard
+Claude Code,train-fasttext,5,0,5,0.0,model-training,hard,data-processing|data-science,data,ML & AI,NLP,Hard,hard
+Claude Code,tune-mjcf,5,3,2,60.0,scientific-computing,medium,mujoco|physics|simulation|numerical-optimization,scientific-computing,Scientific Computing,Robotics/Sim,Medium,medium
+Claude Code,video-processing,5,1,4,20.0,video-processing,hard,video-processing,video-processing,ML & AI,Video Processing,Hard,hard
+Claude Code,vulnerable-secret,5,5,0,100.0,security,medium,security|file-operations,security,Security & Reverse Eng.,CTF/Exploit,Medium,medium
+Claude Code,winning-avg-corewars,5,3,2,60.0,software-engineering,medium,pmars|corewars|gaming,software-engineering,Scientific Computing,Game AI,Medium,medium
+Claude Code,write-compressor,5,2,3,40.0,software-engineering,hard,coding,coding-general,Dev & Lang Tools,Algorithms,Hard,hard

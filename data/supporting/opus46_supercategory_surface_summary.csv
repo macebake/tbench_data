@@ -1,0 +1,46 @@
+supercategory,agent,mean_task_success_rate_pct,task_count,sd_task_success_rate_pct,se_task_success_rate_pct,ci95_half_width_pct
+Dev & Lang Tools,Capy,87.2727,22,22.7160,4.8431,9.4924
+Dev & Lang Tools,Claude Code,68.1818,22,36.8570,7.8579,15.4016
+Dev & Lang Tools,Crux,75.0773,22,29.2109,6.2278,12.2064
+Dev & Lang Tools,Droid,83.6364,22,28.0383,5.9778,11.7165
+Dev & Lang Tools,ForgeCode,94.5455,22,17.6547,3.7640,7.3774
+Dev & Lang Tools,Mux,71.8182,22,39.3563,8.3908,16.4459
+Dev & Lang Tools,Terminus 2,72.7273,22,35.7480,7.6215,14.9382
+Dev & Lang Tools,Terminus-KIRA,90.9091,22,22.0193,4.6945,9.2013
+Dev & Lang Tools,TongAgents,84.5455,22,30.1942,6.4374,12.6173
+ML & AI,Capy,50.0000,18,44.5896,10.5099,20.5994
+ML & AI,Claude Code,32.2222,18,40.0816,9.4473,18.5168
+ML & AI,Crux,43.6111,18,30.0395,7.0804,13.8775
+ML & AI,Droid,43.3333,18,45.1142,10.6335,20.8417
+ML & AI,ForgeCode,62.2222,18,44.9255,10.5890,20.7545
+ML & AI,Mux,53.3333,18,44.9837,10.6027,20.7814
+ML & AI,Terminus 2,43.3333,18,44.5896,10.5099,20.5994
+ML & AI,Terminus-KIRA,54.4444,18,43.2805,10.2013,19.9946
+ML & AI,TongAgents,46.6667,18,42.2875,9.9673,19.5358
+Scientific Computing,Capy,77.7778,18,35.5719,8.3844,16.4334
+Scientific Computing,Claude Code,61.1111,18,35.9557,8.4748,16.6107
+Scientific Computing,Crux,68.0556,18,30.9715,7.3000,14.3081
+Scientific Computing,Droid,75.5556,18,37.2941,8.7903,17.2290
+Scientific Computing,ForgeCode,87.7778,18,29.2163,6.8864,13.4973
+Scientific Computing,Mux,67.7778,18,37.6603,8.8766,17.3982
+Scientific Computing,Terminus 2,60.0000,18,41.1597,9.7014,19.0148
+Scientific Computing,Terminus-KIRA,73.8889,18,33.8055,7.9680,15.6173
+Scientific Computing,TongAgents,71.1111,18,33.7620,7.9578,15.5972
+Security & Reverse Eng.,Capy,85.7143,14,30.8132,8.2352,16.1409
+Security & Reverse Eng.,Claude Code,62.8571,14,42.8645,11.4560,22.4538
+Security & Reverse Eng.,Crux,70.3571,14,30.7261,8.2119,16.0953
+Security & Reverse Eng.,Droid,72.8571,14,41.9576,11.2136,21.9787
+Security & Reverse Eng.,ForgeCode,75.7143,14,42.3746,11.3251,22.1972
+Security & Reverse Eng.,Mux,77.1429,14,39.1110,10.4529,20.4876
+Security & Reverse Eng.,Terminus 2,68.5714,14,40.5457,10.8363,21.2392
+Security & Reverse Eng.,Terminus-KIRA,87.1429,14,29.9817,8.0129,15.7054
+Security & Reverse Eng.,TongAgents,80.0000,14,36.7946,9.8338,19.2742
+Systems & Infra,Capy,75.2941,17,38.4249,9.3194,18.2660
+Systems & Infra,Claude Code,64.7059,17,43.3182,10.5062,20.5922
+Systems & Infra,Crux,76.7647,17,31.2721,7.5846,14.8658
+Systems & Infra,Droid,71.7647,17,36.7823,8.9210,17.4852
+Systems & Infra,ForgeCode,84.7059,17,33.5629,8.1402,15.9548
+Systems & Infra,Mux,63.5294,17,42.5648,10.3235,20.2340
+Systems & Infra,Terminus 2,69.4118,17,41.9032,10.1630,19.9195
+Systems & Infra,Terminus-KIRA,65.8824,17,43.4538,10.5391,20.6566
+Systems & Infra,TongAgents,76.4706,17,33.3431,8.0869,15.8503

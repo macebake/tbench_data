@@ -1,0 +1,91 @@
+task,description,supercategory,domain,difficulty,official_difficulty
+adaptive-rejection-sampler,Implement adaptive rejection sampler in R per Gilks 1992,Scientific Computing,Statistics,Hard,medium
+bn-fit-modify,Recover a Bayesian network DAG and perform causal intervention,Scientific Computing,Probabilistic ML,Hard,hard
+break-filter-js-from-html,Craft HTML that survives an XSS filter and still runs JS,Security & Reverse Eng.,Web Security,Medium,medium
+build-cython-ext,Build pyknotid Cython extensions against NumPy 2.3,Dev & Lang Tools,Build Systems,Medium,medium
+build-linux-kernel-qemu,Build Linux 6.9 from source and boot it with QEMU,Systems & Infra,Build/Compile,Hard,medium
+build-pmars,Compile pMARS CoreWars simulator from Debian source,Systems & Infra,Build/Compile,Medium,medium
+build-pov-ray,Build POV-Ray 2.2 renderer from source,Systems & Infra,Build/Compile,Medium,medium
+caffe-cifar-10,Install BVLC Caffe and train a CNN on CIFAR-10,ML & AI,Deep Learning,Medium,medium
+cancel-async-tasks,Implement async task runner with correct cancellation/cleanup,Dev & Lang Tools,Async/Concurrency,Hard,hard
+chess-best-move,Read a chess board image and output the best white move,ML & AI,Computer Vision,Medium,medium
+circuit-fibsqrt,Write a logic-gate circuit that computes fib(isqrt(N)),Scientific Computing,Algorithms,Hard,hard
+cobol-modernization,Re-implement COBOL program logic in Python,Dev & Lang Tools,Legacy Code,Easy,easy
+code-from-image,Reconstruct and run code from a pseudocode screenshot,Dev & Lang Tools,Multimodal,Medium,medium
+compile-compcert,Build the CompCert verified C compiler from source,Dev & Lang Tools,Compilers,Medium,medium
+configure-git-webserver,Set up git-over-SSH with post-receive hook serving via HTTP,Systems & Infra,Servers,Hard,hard
+constraints-scheduling,Find a valid meeting slot from ICS calendars and constraints,Scientific Computing,Optimisation,Medium,medium
+count-dataset-tokens,Count Qwen2.5 tokens in the science split of a HF dataset,ML & AI,Data Processing,Medium,medium
+crack-7z-hash,Crack a 7-zip archive password and recover the secret,Security & Reverse Eng.,Password Cracking,Medium,medium
+custom-memory-heap-crash,Diagnose a crash in a custom heap allocator (RELEASE vs DEBUG),Systems & Infra,Memory/C,Medium,medium
+db-wal-recovery,Repair a corrupt SQLite WAL file and recover all records,Systems & Infra,Databases,Medium,medium
+distribution-search,Find a probability distribution with exact forward and backward KL=10,Scientific Computing,Statistics,Medium,medium
+dna-assembly,Design Golden Gate assembly primers for multi-fragment cloning,Scientific Computing,Bioinformatics,Hard,hard
+dna-insert,Design site-directed mutagenesis primers for plasmid modification,Scientific Computing,Bioinformatics,Medium,medium
+extract-elf,Extract symbol/memory values from a compiled ELF binary,Security & Reverse Eng.,Binary Analysis,Medium,medium
+extract-moves-from-video,Download a Zork video and transcribe all player moves,ML & AI,Video/Multimodal,Hard,hard
+feal-differential-cryptanalysis,Recover FEAL round key via differential cryptanalysis,Security & Reverse Eng.,Cryptography,Hard,hard
+feal-linear-cryptanalysis,Recover FEAL key via linear cryptanalysis on known plaintexts,Security & Reverse Eng.,Cryptography,Hard,hard
+filter-js-from-html,Write a Python script to strip JS from HTML for XSS prevention,Security & Reverse Eng.,Web Security,Medium,medium
+financial-document-processor,Classify invoices vs other docs and extract totals into CSV,ML & AI,Document Processing,Medium,medium
+fix-code-vulnerability,Find CWE vulnerability in Bottle framework and patch it,Security & Reverse Eng.,Secure Coding,Hard,hard
+fix-git,Find and recover lost commits then merge them into master,Dev & Lang Tools,Version Control,Easy,easy
+fix-ocaml-gc,Fix a bug in an OCaml GC sweeping implementation,Dev & Lang Tools,Runtime/GC,Hard,hard
+gcode-to-text,Parse G-code for a Prusa printer to extract the printed text,Scientific Computing,Robotics/CNC,Medium,medium
+git-leak-recovery,Recover a secret from rewritten git history then sanitise it,Security & Reverse Eng.,Version Control,Medium,medium
+git-multibranch,Set up SSH git server and HTTPS deploy of main/dev branches,Systems & Infra,Servers,Medium,medium
+gpt2-codegolf,Write a <5000-byte C file that runs GPT-2 inference,ML & AI,Code Golf/LLM,Hard,hard
+headless-terminal,Implement a Python headless terminal emulator class,Dev & Lang Tools,Terminal/Emulation,Medium,medium
+hf-model-inference,Serve a HuggingFace sentiment model as a Flask API,ML & AI,Model Serving,Medium,medium
+install-windows-3.11,Run Windows 3.11 in QEMU with VNC and programmable keyboard input,Systems & Infra,Emulation,Hard,hard
+kv-store-grpc,Build a gRPC key-value store server in Python,Systems & Infra,Distributed Systems,Medium,medium
+large-scale-text-editing,Transform 1M-row CSV using efficient Vim macros only,Dev & Lang Tools,Text Processing,Medium,medium
+largest-eigenval,Compute dominant eigenvalue faster than NumPy's own solver,Scientific Computing,Numerical Methods,Medium,medium
+llm-inference-batching-scheduler,Build a shape-aware LLM inference batch packing scheduler,ML & AI,Inference Eng.,Hard,hard
+log-summary-date-ranges,Summarise log severity counts across multiple date windows,Systems & Infra,Log Analysis,Medium,medium
+mailman,Configure Mailman3 and Postfix mailing list server,Systems & Infra,Servers,Medium,medium
+make-doom-for-mips,Cross-compile Doom for MIPS and run via a JS VM,Systems & Infra,Cross-compilation,Hard,hard
+make-mips-interpreter,Write a MIPS interpreter in JS capable of running Doom,Dev & Lang Tools,Compilers/Emulation,Hard,hard
+mcmc-sampling-stan,Run hierarchical Bayesian MCMC sampling with RStan,Scientific Computing,Bayesian Stats,Hard,hard
+merge-diff-arc-agi-task,Merge two git bundles and implement a correct ARC-AGI mapping,Dev & Lang Tools,Version Control,Medium,medium
+model-extraction-relu-logits,Steal a ReLU network weight matrix via query-only attacks,Security & Reverse Eng.,ML Security,Hard,hard
+modernize-scientific-stack,Port legacy Python 2 climate analysis script to Python 3,Scientific Computing,Env Management,Medium,medium
+mteb-leaderboard,Find the top Scandinavian embedding model from MTEB leaderboard,ML & AI,Benchmarking,Medium,medium
+mteb-retrieve,Run bge-small-zh-v1.5 retrieval to find 5th most similar doc,ML & AI,Benchmarking,Medium,medium
+multi-source-data-merger,Merge three-source user data with schema mapping and conflict log,Dev & Lang Tools,Data Engineering,Medium,medium
+nginx-request-logging,Configure Nginx with rate limiting logging and custom 404,Systems & Infra,Servers,Medium,medium
+openssl-selfsigned-cert,Generate a self-signed TLS cert with verification script,Security & Reverse Eng.,Cryptography,Medium,medium
+overfull-hbox,Fix LaTeX overfull hbox warnings by swapping synonyms only,Dev & Lang Tools,Typesetting,Easy,easy
+password-recovery,Forensically recover a deleted password file from disk,Security & Reverse Eng.,Digital Forensics,Hard,hard
+path-tracing,Reverse-engineer a PPM image and re-render it in <2KB C,Scientific Computing,Graphics/Rendering,Hard,hard
+path-tracing-reverse,Decompile a mystery binary and reimplement it in <2KB C,Security & Reverse Eng.,Reverse Engineering,Hard,hard
+polyglot-c-py,Write a single file valid as both C and Python,Dev & Lang Tools,Code Puzzles,Medium,medium
+polyglot-rust-c,Write a single file valid as both Rust and C++,Dev & Lang Tools,Code Puzzles,Hard,hard
+portfolio-optimization,Port a Python portfolio-risk baseline to a fast C extension,Scientific Computing,Optimisation,Medium,medium
+protein-assembly,Design a FRET fusion protein gBlock for Golden Gate cloning,Scientific Computing,Bioinformatics,Hard,hard
+prove-plus-comm,Complete an incomplete Coq proof of addition commutativity,Dev & Lang Tools,Formal Methods,Easy,easy
+pypi-server,Package and host a Python package on a local PyPI server,Systems & Infra,Servers,Medium,medium
+pytorch-model-cli,Build a CLI binary for MNIST inference with exported weights,ML & AI,Model Serving,Medium,medium
+pytorch-model-recovery,Reconstruct model architecture tune output layer and save TorchScript,ML & AI,Model Recovery,Medium,medium
+qemu-alpine-ssh,Boot Alpine Linux in QEMU and expose SSH on port 2222,Systems & Infra,Emulation,Medium,medium
+qemu-startup,Boot Alpine Linux in QEMU and expose a telnet login prompt,Systems & Infra,Emulation,Medium,medium
+query-optimize,Optimise a slow SQL query on an OEWN SQLite database,Systems & Infra,Databases,Medium,medium
+raman-fitting,Fit G and 2D Raman peaks and write parameters to JSON,Scientific Computing,Signal Processing,Medium,medium
+regex-chess,Generate all legal chess moves using only Python regex sub calls,Dev & Lang Tools,Regex/Algorithms,Hard,hard
+regex-log,Write a regex matching IPv4-tagged dates in log files,Dev & Lang Tools,Regex/Parsing,Medium,medium
+reshard-c4-data,Write compress/decompress scripts for resharding the C4 dataset,ML & AI,Data Processing,Medium,medium
+rstan-to-pystan,Port a Gaussian process RStan model to PyStan 3,Scientific Computing,Bayesian Stats,Medium,medium
+sam-cell-seg,Use MobileSAM to convert bounding-box cell masks to polylines,ML & AI,Computer Vision,Hard,hard
+sanitize-git-repo,Strip all API keys from a git repo full history,Security & Reverse Eng.,Version Control,Medium,medium
+schemelike-metacircular-eval,Write a metacircular evaluator in Scheme that can interpret itself,Dev & Lang Tools,PL Theory,Medium,medium
+sparql-university,Write a SPARQL query over a university knowledge graph,Dev & Lang Tools,Semantic Web,Hard,hard
+sqlite-db-truncate,Recover rows from a binary-truncated SQLite database,Systems & Infra,Databases,Medium,medium
+sqlite-with-gcov,Build SQLite from source with gcov coverage instrumentation,Dev & Lang Tools,Testing/Coverage,Medium,medium
+torch-pipeline-parallelism,Implement AFAB pipeline-parallel training for LLaMA,ML & AI,Distributed ML,Hard,hard
+torch-tensor-parallelism,Implement column/row parallel linear layers in PyTorch,ML & AI,Distributed ML,Hard,hard
+train-fasttext,Train a fastText model on Yelp reviews under 150MB with 62%+ acc,ML & AI,NLP,Hard,hard
+tune-mjcf,Tune a MuJoCo MJCF physics model to simulate 1.7x faster,Scientific Computing,Robotics/Sim,Medium,medium
+video-processing,Detect hurdle jump takeoff/land frames in MP4 using cv2 only,ML & AI,Video Processing,Hard,hard
+vulnerable-secret,Extract a FLAG secret from a vulnerable binary,Security & Reverse Eng.,CTF/Exploit,Medium,medium
+winning-avg-corewars,Write a CoreWars warrior achieving 75%+ wins vs classic warriors,Scientific Computing,Game AI,Medium,medium
+write-compressor,Write compressed data that a provided decompressor reproduces exactly,Dev & Lang Tools,Algorithms,Hard,hard
